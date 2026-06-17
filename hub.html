@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Hub · Last + Lace</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link rel="stylesheet" href="app.css"/>
+</head>
+<body>
+<div class="app">
+  <!-- LEFT NAV (rendered by shell.js) -->
+  <aside class="sidebar" data-ll-nav></aside>
+
+  <!-- MAIN -->
+  <main class="main" data-screen-label="Hub">
+    <header class="topbar">
+      <div class="breadcrumb">
+        <span class="crumb">Daily Insight Hub</span>
+        <span class="sep">/</span>
+        <span class="crumb current">Overview</span>
+      </div>
+      <div class="row gap2">
+        <div class="notif-anchor">
+          <button class="iconbtn notif-btn" id="notifBtn" onclick="toggleNotif()">
+            <span class="ic" data-ic="bell"></span>
+            <span class="notif-dot">3</span>
+          </button>
+          <!-- NOTIFICATION DRAWER -->
+          <div class="notif-drawer" id="notifDrawer">
+            <div class="notif-header">
+              <div class="row gap3">
+                <span class="display-xs">Notifications</span>
+                <span class="badge badge-error"><span class="dot"></span>3 urgent</span>
+              </div>
+              <button class="btn btn-tertiary btn-sm" onclick="markAllRead()">Mark all read</button>
+            </div>
+            <div class="notif-scroll">
+
+              <!-- GROUP: Urgent -->
+              <div class="notif-group-label"><span class="label-sm">Urgent</span></div>
+
+              <a class="notif-item unread red" href="vip-health.html">
+                <span class="nicon red"><span class="ic" data-ic="diamond"></span></span>
+                <div class="notif-body">
+                  <p class="notif-title">Dashiell Sato — 218 days lapsed</p>
+                  <p class="notif-sub">Wedding in September. Draft outreach before end of day.</p>
+                  <span class="notif-time">2 min ago</span>
+                </div>
+                <span class="unread-dot"></span>
+              </a>
+
+              <a class="notif-item unread red" href="inventory.html">
+                <span class="nicon red"><span class="ic" data-ic="warning"></span></span>
+                <div class="notif-body">
+                  <p class="notif-title">Edward Green FW26 — 14 days late</p>
+                  <p class="notif-sub">Flagship stockout in 6 days. PO pre-filled and ready to place.</p>
+                  <span class="notif-time">28 min ago</span>
+                </div>
+                <span class="unread-dot"></span>
+              </a>
+
+              <a class="notif-item unread red" href="riverside.html">
+                <span class="nicon red"><span class="ic" data-ic="trenddown"></span></span>
+                <div class="notif-body">
+                  <p class="notif-title">Riverside conversion dropped 12.8%</p>
+                  <p class="notif-sub">Foot traffic up 15% but sales lag. Closing problem — not demand.</p>
+                  <span class="notif-time">1 hr ago</span>
+                </div>
+                <span class="unread-dot"></span>
+              </a>
+
+              <!-- GROUP: Earlier today -->
+              <div class="notif-group-label" style="margin-top:8px"><span class="label-sm">Earlier today</span></div>
+
+              <a class="notif-item" href="inventory.html">
+                <span class="nicon gold"><span class="ic" data-ic="truck"></span></span>
+                <div class="notif-body">
+                  <p class="notif-title">3 transfers ready to approve</p>
+                  <p class="notif-sub">Common Projects 41 → Flagship · Margiela 44 → Flagship · Aquazzura 38 → Riverside</p>
+                  <span class="notif-time">2 hr ago</span>
+                </div>
+              </a>
+
+              <a class="notif-item" href="staff.html">
+                <span class="nicon amber"><span class="ic" data-ic="groups"></span></span>
+                <div class="notif-body">
+                  <p class="notif-title">Riverside coaching review due</p>
+                  <p class="notif-sub">Tobias, Eleanor, Sebastián — all under $5k in May.</p>
+                  <span class="notif-time">3 hr ago</span>
+                </div>
+              </a>
+
+              <a class="notif-item" href="vip-health.html">
+                <span class="nicon"><span class="ic" data-ic="star"></span></span>
+                <div class="notif-body">
+                  <p class="notif-title">Julian Thorne — anniversary in 10 days</p>
+                  <p class="notif-sub">Suggested gesture: hand-finished Edward Green shoe trees.</p>
+                  <span class="notif-time">5 hr ago</span>
+                </div>
+              </a>
+
+            </div>
+            <div class="notif-footer">
+              <button class="btn btn-secondary btn-block btn-sm">View all activity</button>
+            </div>
+          </div>
+        </div>
+        <button class="iconbtn"><span class="ic" data-ic="share"></span></button>
+      </div>
+    </header>
+
+    <div class="canvas">
+      <div class="canvas-inner stack" style="gap:44px">
+
+        <!-- HERO -->
+        <section class="rise">
+          <h1 class="display-lg">Good morning, Marisol.<br/><span class="serif-italic">Three things need your attention today.</span></h1>
+          <p class="label-sm t-2" style="margin-top:16px">Tuesday, June 3, 2026&nbsp;&nbsp;·&nbsp;&nbsp;Last updated 08:42 AM&nbsp;&nbsp;·&nbsp;&nbsp;All locations</p>
+        </section>
+
+        <!-- LACEY ACTIVITY STRIP -->
+        <section class="rise">
+          <div style="background:var(--charcoal); border-radius:var(--r-card); padding:16px 20px">
+            <div class="spread" style="margin-bottom:16px">
+              <span class="label-sm" style="color:var(--on-charcoal-2); letter-spacing:.13em">Lacey · This Morning</span>
+              <span style="font-size:11px; font-weight:600; color:var(--gold); cursor:default; letter-spacing:.04em">View all activity →</span>
+            </div>
+            <div class="al-log">
+              <div class="al-row">
+                <span class="al-mark ok">✓</span>
+                <span class="text-sm" style="color:var(--on-charcoal)">Outreach sent to <strong>Idris Whitfield</strong> · 202 days lapsed · opened 9:31 AM <span class="al-cta">[Undo]</span></span>
+              </div>
+              <div class="al-row">
+                <span class="al-mark ok">✓</span>
+                <span class="text-sm" style="color:var(--on-charcoal)">2 units <strong>Margiela Replica Low size 42</strong> transferred Highland Park → Flagship · arriving June 5</span>
+              </div>
+              <div class="al-row">
+                <span class="al-mark ok">✓</span>
+                <span class="text-sm" style="color:var(--on-charcoal)">Shift briefings sent to <strong>all 3 stores</strong> · 8:00 AM · 25 associates notified</span>
+              </div>
+              <div class="al-row">
+                <span class="al-mark warn">⚠</span>
+                <span class="text-sm" style="color:var(--on-charcoal)"><strong>Edward Green reorder $3,512</strong> held — exceeds your $2K limit <span class="al-cta">[Review]</span></span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- KPI STRIP -->
+        <section class="grid rise" style="grid-template-columns:repeat(4,1fr); gap:16px">
+          <!-- Revenue -->
+          <div class="card card-hover card-pad stack" style="gap:18px; padding:20px">
+            <div class="stack gap2">
+              <span class="label-sm t-2">Total Revenue · May</span>
+              <span class="stat" style="font-size:33px">$171.1k</span>
+              <span class="text-xs fw6 t-green tick-up">4.2% vs Apr</span>
+            </div>
+            <div style="margin-top:auto">
+              <svg class="spark" viewBox="0 0 120 32" preserveAspectRatio="none">
+                <polyline fill="none" stroke="var(--green)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="0,28 20,24 40,26 60,20 80,18 100,14 120,10"/>
+                <circle cx="120" cy="10" r="2.5" fill="var(--green)"/>
+              </svg>
+              <p class="label-sm t-3" style="margin-top:8px; letter-spacing:.06em">FL $69.8k · HP $66.1k · RS $35.2k</p>
+            </div>
+          </div>
+          <!-- Avg daily -->
+          <div class="card card-hover card-pad stack" style="gap:18px; padding:20px">
+            <div class="stack gap2">
+              <span class="label-sm t-2">Avg Daily Revenue</span>
+              <span class="stat" style="font-size:33px">$4,389</span>
+              <span class="text-xs fw6 t-red">Riverside dragging avg</span>
+            </div>
+            <div style="margin-top:auto">
+              <svg class="spark" viewBox="0 0 120 32" preserveAspectRatio="none">
+                <polyline fill="none" stroke="var(--red)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="0,16 20,14 40,18 60,12 80,20 100,16 120,22"/>
+                <circle cx="120" cy="22" r="2.5" fill="var(--red)"/>
+              </svg>
+              <p class="label-sm t-3" style="margin-top:8px; letter-spacing:.06em">FL $5,366 · HP $5,084 · RS $2,710</p>
+            </div>
+          </div>
+          <!-- VIP risk -->
+          <div class="card card-hover card-pad stack" style="gap:18px; padding:20px">
+            <div class="stack gap2">
+              <span class="label-sm t-2">VIPs at Risk</span>
+              <span class="stat" style="font-size:33px">38</span>
+              <span class="text-xs fw6 t-red tick-up">6 since last week</span>
+            </div>
+            <div style="margin-top:auto">
+              <svg class="spark" viewBox="0 0 120 32" preserveAspectRatio="none">
+                <polyline fill="none" stroke="var(--red)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="0,26 20,24 40,22 60,20 80,18 100,16 120,12"/>
+                <circle cx="120" cy="12" r="2.5" fill="var(--red)"/>
+              </svg>
+              <p class="label-sm t-3" style="margin-top:8px; letter-spacing:.06em">5 urgent · Dashiell 218 days</p>
+            </div>
+          </div>
+          <!-- Margin -->
+          <div class="card card-hover card-pad stack lc-eg-card" style="gap:18px; padding:20px; cursor:pointer" onclick="lcGo(1)" title="Ask Lacey about Edward Green">
+            <div class="stack gap2">
+              <span class="label-sm t-2">Edward Green Margin</span>
+              <span class="stat" style="font-size:33px">$16.6k</span>
+              <span class="text-xs fw6 t-green">Top brand · May</span>
+            </div>
+            <div style="margin-top:auto">
+              <svg class="spark" viewBox="0 0 120 32" preserveAspectRatio="none">
+                <polyline fill="none" stroke="var(--green)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" points="0,24 20,20 40,22 60,16 80,12 100,10 120,8"/>
+                <circle cx="120" cy="8" r="2.5" fill="var(--green)"/>
+              </svg>
+              <p class="label-sm t-3" style="margin-top:8px; letter-spacing:.06em">Supplier 14 days late</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- LACEY APPROVAL QUEUE -->
+        <section class="rise stack" style="gap:12px">
+
+          <!-- Queue count row -->
+          <div class="spread" style="padding:2px 2px 0">
+            <span class="text-sm fw6">Needs your attention</span>
+            <span class="text-xs fw6 t-gold" style="cursor:default">6 items in queue · See all →</span>
+          </div>
+
+          <!-- Digest cards -->
+          <div class="grid" style="grid-template-columns:1fr 1fr; gap:12px">
+            <div class="digest-card">
+              <span class="label-sm" style="color:var(--red); display:block; margin-bottom:10px">Needs you · Inventory</span>
+              <p class="card-body"><strong>Common Projects Achilles Low</strong> stocked out at Flagship — sizes 41 + 43. <strong>Edward Green FW26</strong> order 14 days late. <em>I held the $3,512 reorder — above your limit.</em></p>
+              <div class="row gap2" style="margin-top:16px">
+                <button class="btn btn-gold btn-sm btn-label">Approve $3,512</button>
+                <button class="btn btn-secondary btn-sm btn-label">Edit order</button>
+              </div>
+            </div>
+            <div class="digest-card">
+              <span class="label-sm" style="color:var(--green); display:block; margin-bottom:10px">Handled · VIP</span>
+              <p class="card-body"><strong>Dashiell Sato</strong> — 218 days lapsed, wedding in September. <em>I drafted a personal note in your voice referencing his Edward Green preference. Review before it sends at 10am?</em></p>
+              <div class="row gap2" style="margin-top:16px">
+                <button class="btn btn-primary btn-sm btn-label">Review + send</button>
+                <button class="btn btn-secondary btn-sm btn-label">Looks good, send</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Store health -->
+          <div class="card" style="padding:20px 24px">
+            <span class="label-sm t-2" style="display:block; margin-bottom:14px">Store Health · This Morning</span>
+            <div class="grid" style="grid-template-columns:repeat(3,1fr); gap:12px">
+              <div class="store-tile">
+                <span class="label-sm t-2">Flagship</span>
+                <span class="store-rev">$5,366</span>
+                <span class="text-xs fw6 t-green" style="display:block; margin-bottom:5px">↑ 4.2% · healthy</span>
+                <span class="text-xs t-3">16 VIP visits May</span>
+              </div>
+              <div class="store-tile">
+                <span class="label-sm t-2">Highland Park</span>
+                <span class="store-rev">$5,084</span>
+                <span class="text-xs fw6 t-green" style="display:block; margin-bottom:5px">Steady · healthy</span>
+                <span class="text-xs t-3">Caspian at $6.3k May</span>
+              </div>
+              <div class="store-tile flagged">
+                <span class="label-sm" style="color:var(--red)">Riverside !</span>
+                <span class="store-rev t-red">$2,710</span>
+                <span class="text-xs fw6 t-red" style="display:block; margin-bottom:5px">↓ 12.8% · review</span>
+                <span class="text-xs t-3">9 VIP visits May</span>
+              </div>
+            </div>
+          </div>
+
+        </section>
+
+        <!-- AGENDA -->
+        <section class="card card-pad rise" style="padding:8px 32px 14px">
+          <div class="spread" style="padding:22px 0 6px; border-bottom:1px solid var(--line)">
+            <span class="label" style="letter-spacing:.18em">Today's Agenda</span>
+            <span class="text-sm t-3">Tue Jun 3 · 4 items</span>
+          </div>
+
+          <a class="agenda-item" href="vip-health.html">
+            <span class="ag-time">9:00</span>
+            <span class="ag-dot" style="background:var(--red)"></span>
+            <span class="ag-body">
+              <span class="display-xs ag-title">Dashiell Sato — outreach due</span>
+              <span class="text-sm t-2">218 days lapsed · Wedding in September · Edward Green size 43</span>
+              <span class="note-attr" style="display:inline-flex;align-items:center;gap:5px;font-size:11px;color:var(--ink-3);font-weight:500"><span class="ic ic-sm" data-ic="person"></span>Flagged by Theo Park · Flagship &nbsp;·&nbsp; May 14, 2026</span>
+              <span class="badge badge-error" style="margin-top:8px"><span class="dot"></span>Urgent VIP</span>
+            </span>
+            <span class="ic ag-arrow" data-ic="forward"></span>
+          </a>
+
+          <a class="agenda-item" href="inventory.html">
+            <span class="ag-time">10:30</span>
+            <span class="ag-dot" style="background:var(--red)"></span>
+            <span class="ag-body">
+              <span class="display-xs ag-title">Approve inventory transfers</span>
+              <span class="text-sm t-2">Common Projects size 41 → Flagship · Margiela size 44 → Flagship · 3 transfers pending</span>
+              <span class="badge badge-error" style="margin-top:10px"><span class="dot"></span>Stockout risk</span>
+            </span>
+            <span class="ic ag-arrow" data-ic="forward"></span>
+          </a>
+
+          <a class="agenda-item" href="staff.html">
+            <span class="ag-time">1:00</span>
+            <span class="ag-dot" style="background:var(--gold)"></span>
+            <span class="ag-body">
+              <span class="display-xs ag-title">Riverside coaching review</span>
+              <span class="text-sm t-2">Tobias Greenwood · Eleanor Pemberton · Sebastián Russo — all under $5k May</span>
+              <span class="badge badge-gold" style="margin-top:10px"><span class="dot"></span>Staff</span>
+            </span>
+            <span class="ic ag-arrow" data-ic="forward"></span>
+          </a>
+
+          <a class="agenda-item" href="inventory.html" style="border-bottom:none">
+            <span class="ag-time">3:30</span>
+            <span class="ag-dot" style="background:var(--line-2)"></span>
+            <span class="ag-body">
+              <span class="display-xs ag-title">Edward Green PO — review &amp; place order</span>
+              <span class="text-sm t-2">FW26 order 14 days late · Flagship stockout in 6 days · AI pre-filled order ready</span>
+              <span class="badge badge-gray" style="margin-top:10px">Operations</span>
+            </span>
+            <span class="ic ag-arrow" data-ic="forward"></span>
+          </a>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- LACEY PANEL -->
+  <aside class="lacey">
+    <div class="lacey-head" data-ll-lacey-head style="display:none"></div>
+
+    <!-- Custom Lacey header -->
+    <div class="lc-head">
+      <button class="lc-back" id="lcBack" onclick="lcBackStep()" aria-label="Back">
+        <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3 5 8l5 5"/></svg>
+      </button>
+      <div class="lc-avatar">L</div>
+      <span class="lc-name">Lacey AI</span>
+      <span class="lc-ctx" id="lcCtx"></span>
+    </div>
+
+    <div class="lacey-scroll lc-scroll">
+
+      <!-- STATE 0 · default assistive -->
+      <div class="lc-state on" data-lstate="0">
+        <div class="lc-bubble">
+          <em>Three things are expiring or arriving today — the <strong>Margiela transfer</strong> lands at Flagship this afternoon, <strong>Dashiell’s outreach</strong> sends at 10am, and the <strong>Edward Green reorder</strong> deadline is end of day. Want me to walk you through what needs you first?</em>
+        </div>
+        <div class="lc-section-label">Explore with Lacey</div>
+        <div class="lc-chips">
+          <button class="lc-chip" onclick="lcToast('Margiela transfer lands at Flagship this afternoon.')"><span>Tell me about the Margiela transfer</span><span class="lc-arrow">→</span></button>
+          <button class="lc-chip" onclick="lcToast('Dashiell’s outreach is queued for 10am.')"><span>Review Dashiell’s outreach before it sends</span><span class="lc-arrow">→</span></button>
+          <button class="lc-chip" onclick="lcGo(1)"><span>What should I do about Edward Green?</span><span class="lc-arrow">→</span></button>
+          <button class="lc-chip" onclick="lcToast('I’ll pull together everything that needs you today.')"><span>What else needs me today?</span><span class="lc-arrow">→</span></button>
+        </div>
+        <p class="lc-hint"><em>Or ask Lacey anything about your business</em></p>
+      </div>
+
+      <!-- STATE 1 · entry -->
+      <div class="lc-state" data-lstate="1">
+        <div class="lc-bubble"><p>"<strong>Edward Green</strong> is your #1 margin brand — $16,637 in May. But the FW26 order is 14 days late and Flagship stocks out in <strong>6 days</strong>. There’s a lot here. Want me to walk you through it, or tell me where to start?"</p></div>
+        <div class="lc-chips">
+          <button class="lc-chip" onclick="lcGo(2)"><span>Walk me through it</span><span class="lc-arrow">→</span></button>
+          <button class="lc-chip" onclick="lcGo(2)"><span>Show me the supplier situation</span><span class="lc-arrow">→</span></button>
+          <button class="lc-chip" onclick="lcGo(3)"><span>Show me sales performance</span><span class="lc-arrow">→</span></button>
+          <button class="lc-chip" onclick="lcGo(4)"><span>Who are my Edward Green customers?</span><span class="lc-arrow">→</span></button>
+        </div>
+      </div>
+
+      <!-- STATE 2 · supplier -->
+      <div class="lc-state" data-lstate="2">
+        <div class="lc-bubble"><p>"Starting with the urgent part. The <strong>FW26 order</strong> is stuck at port — 14 days delayed. At current sell-through, Flagship runs out of Galway Boots size 42 and 43 in <strong>6 days</strong>. Highland Park has 3 units — I can transfer them tonight."</p></div>
+        <div class="lc-data">
+          <div class="lc-drow"><span class="lc-dlabel">FW26 order status</span><span class="lc-dval warn">14 days late</span></div>
+          <div class="lc-drow"><span class="lc-dlabel">Flagship stockout</span><span class="lc-dval warn">6 days</span></div>
+          <div class="lc-drow"><span class="lc-dlabel">HP emergency transfer</span><span class="lc-dval good">3 units available</span></div>
+          <div class="lc-drow"><span class="lc-dlabel">Reorder total</span><span class="lc-dval warn">$3,512 · held</span></div>
+        </div>
+        <div class="lc-sugg"><p>"I can <strong>approve the HP transfer tonight</strong> and <strong>place the reorder</strong> once you confirm the amount. Want me to set both up?"</p></div>
+        <button class="lc-btn-primary" onclick="lcToast('Transfer queued for tonight · reorder ready'); lcGo(5)">Approve transfer + reorder →</button>
+        <div class="lc-chips">
+          <button class="lc-chip" onclick="lcGo(3)"><span>Show me sales performance next</span><span class="lc-arrow">→</span></button>
+          <button class="lc-chip" onclick="lcToast('Opening the reorder editor…')"><span>Edit the reorder first</span><span class="lc-arrow">→</span></button>
+        </div>
+      </div>
+
+      <!-- STATE 3 · sales -->
+      <div class="lc-state" data-lstate="3">
+        <div class="lc-bubble"><p>"Edward Green is your <strong>highest-margin brand</strong> — $16,637 in May, up 3 months running. Flagship drives most of it. Riverside hasn’t moved a single pair this month."</p></div>
+        <div class="lc-section-label">Revenue by location · May</div>
+        <div class="lc-data">
+          <div class="lc-drow"><span class="lc-dname">Flagship</span><span class="lc-dval good">$11,240 · strong</span></div>
+          <div class="lc-drow"><span class="lc-dname">Highland Park</span><span class="lc-dval good">$5,397 · healthy</span></div>
+          <div class="lc-drow"><span class="lc-dname">Riverside</span><span class="lc-dval warn">$0 · nothing sold</span></div>
+        </div>
+        <div class="lc-spark">
+          <div class="lc-bar" style="height:40%"></div>
+          <div class="lc-bar" style="height:55%"></div>
+          <div class="lc-bar" style="height:60%"></div>
+          <div class="lc-bar hl" style="height:75%"></div>
+          <div class="lc-bar hl" style="height:85%"></div>
+          <div class="lc-bar top" style="height:100%"></div>
+        </div>
+        <div class="lc-sugg"><p>"Riverside not selling Edward Green is a <strong>training gap</strong>, not a demand gap. Worth a brand story briefing for that team. Want me to draft one?"</p></div>
+        <div class="lc-chips">
+          <button class="lc-chip" onclick="lcToast('Drafting the Riverside brand briefing…')"><span>Draft the Riverside briefing</span><span class="lc-arrow">→</span></button>
+          <button class="lc-chip" onclick="lcGo(4)"><span>Show me my Edward Green customers</span><span class="lc-arrow">→</span></button>
+        </div>
+      </div>
+
+      <!-- STATE 4 · customers -->
+      <div class="lc-state" data-lstate="4">
+        <div class="lc-bubble"><p>"You have <strong>4 loyal Edward Green customers</strong>. Two are lapsed — and the stockout makes their next visit riskier. Dashiell’s outreach already went out this morning."</p></div>
+        <div class="lc-vip"><div class="lc-vip-av">DS</div><div class="lc-vip-meta"><div class="lc-vip-name">Dashiell Sato</div><div class="lc-vip-note">Size 43 · wedding Sept · outreach sent 9:31am</div></div><span class="lc-vip-status good">✓ Contacted</span></div>
+        <div class="lc-vip"><div class="lc-vip-av">JA</div><div class="lc-vip-meta"><div class="lc-vip-name">Jasper Adebayo</div><div class="lc-vip-note">Size 42 · 216 days lapsed · frustrated w/ Riverside</div></div><span class="lc-vip-status warn">Needs note</span></div>
+        <div class="lc-vip"><div class="lc-vip-av">EF</div><div class="lc-vip-meta"><div class="lc-vip-name">Emerson Featherstone</div><div class="lc-vip-note">Size 43 · newly engaged · groom shoes</div></div><span class="lc-vip-status warn">Needs note</span></div>
+        <div class="lc-vip"><div class="lc-vip-av">IW</div><div class="lc-vip-meta"><div class="lc-vip-name">Idris Whitfield</div><div class="lc-vip-note">Size 40 · active · last visit 3 weeks ago</div></div><span class="lc-vip-status good">Stable</span></div>
+        <div class="lc-sugg" style="margin-top:12px"><p>"Want me to <strong>draft outreach to Jasper and Emerson</strong> while the stockout is happening? Better to reach them before the gap shows."</p></div>
+        <button class="lc-btn-primary" onclick="lcToast('Drafting notes to Jasper + Emerson…'); lcGo(5)">Draft both outreach notes →</button>
+        <button class="lc-btn-ghost" onclick="location.href='vip-health.html'">View full VIP profiles</button>
+      </div>
+
+      <!-- STATE 5 · summary -->
+      <div class="lc-state" data-lstate="5">
+        <div class="lc-bubble"><p>"Here’s everything on <strong>Edward Green</strong> — three things need you, two I can handle now."</p></div>
+        <div class="lc-data">
+          <div class="lc-drow"><span class="lc-dlabel good-label">✓ Lacey can do</span><span class="lc-dval good">HP transfer tonight</span></div>
+          <div class="lc-drow"><span class="lc-dlabel good-label">✓ Lacey can do</span><span class="lc-dval good">Draft Jasper + Emerson notes</span></div>
+          <div class="lc-divider"></div>
+          <div class="lc-drow"><span class="lc-dlabel warn-label">⚠ Needs you</span><span class="lc-dval warn">Approve $3,512 reorder</span></div>
+          <div class="lc-drow"><span class="lc-dlabel warn-label">⚠ Needs you</span><span class="lc-dval warn">Riverside brand briefing</span></div>
+          <div class="lc-drow"><span class="lc-dlabel warn-label">⚠ Needs you</span><span class="lc-dval warn">Review outreach drafts</span></div>
+        </div>
+        <button class="lc-btn-primary" onclick="lcToast('On it — handling the transfer and drafts now.')">Handle everything →</button>
+        <button class="lc-btn-ghost" onclick="lcToast('Reorder approved — $3,512.')">Approve reorder only</button>
+        <button class="lc-btn-dismiss" onclick="lcGo(0)">Come back to this later</button>
+      </div>
+
+    </div>
+
+    <!-- Custom footer -->
+    <div class="lc-foot">
+      <div class="lc-search">
+        <input type="text" class="lc-input" id="lcInput" placeholder="Ask Lacey…"/>
+        <button class="lc-send">→</button>
+      </div>
+      <p class="lc-rules"><em>Working from 8 rules you’ve set · <a href="#">Review →</a></em></p>
+    </div>
+
+    <div class="lacey-foot" data-ll-lacey-foot style="display:none"></div>
+    <div class="lc-toast" id="lcToast"></div>
+  </aside>
+</div>
+
+<style>
+  /* ---- Lacey activity log ---- */
+  .al-log{ display:flex; flex-direction:column; gap:8px; }
+  .al-row{ display:flex; gap:10px; align-items:baseline; font-size:13px; line-height:1.5; }
+  .al-row .text-sm{ font-style:italic; }
+  .al-row .text-sm strong{ font-style:normal; color:var(--gold); font-weight:500; }
+  .al-mark{ flex-shrink:0; width:14px; font-size:13px; font-weight:700; text-align:center; }
+  .al-mark.ok{ color:var(--gold); }
+  .al-mark.warn{ color:var(--on-charcoal); }
+  .al-cta{ color:var(--gold); font-weight:600; font-style:normal; cursor:default; }
+
+  /* ---- Digest cards ---- */
+  .digest-card{ background:var(--canvas); border:0.5px solid var(--line-2); border-left:2.5px solid var(--gold); border-radius:var(--r-lg); padding:18px 20px; }
+  .digest-card .card-body{ font-size:13.5px; line-height:1.6; color:var(--ink); margin-bottom:0; }
+  .digest-card .card-body em{ font-style:italic; color:var(--ink-2); }
+
+  /* ---- Store tiles ---- */
+  .store-tile{ background:var(--canvas); border:1px solid var(--line); border-radius:var(--r-lg); padding:14px 18px; }
+  .store-tile.flagged{ border-color:var(--red); }
+  .store-tile .store-rev{ font-family:var(--serif); font-size:28px; font-weight:400; letter-spacing:-.01em; font-variant-numeric:tabular-nums; line-height:1.2; display:block; margin:5px 0 4px; }
+  .store-tile.flagged .store-rev{ color:var(--red); }
+
+  .agenda-item{ display:flex; gap:22px; padding:22px 0; border-bottom:1px solid var(--line-3); }
+  .agenda-item:hover .ag-title{ text-decoration:underline; }
+  .agenda-item:hover .ag-arrow{ opacity:1; transform:translateX(0); }
+  .ag-time{ width:46px; flex-shrink:0; font-size:13px; color:var(--ink-2); padding-top:3px; font-variant-numeric:tabular-nums; }
+  .ag-dot{ width:8px; height:8px; border-radius:50%; flex-shrink:0; margin-top:9px; }
+  .ag-body{ display:flex; flex-direction:column; gap:5px; flex:1; }
+  .ag-body .badge{ align-self:flex-start; }
+
+  /* ---- Notification drawer ---- */
+  .notif-anchor{ position:relative; }
+  .notif-btn{ position:relative; }
+  .notif-dot{
+    position:absolute; top:4px; right:4px;
+    min-width:16px; height:16px; padding:0 4px;
+    background:var(--red); color:#fff;
+    font-size:9px; font-weight:700; letter-spacing:.04em;
+    border-radius:99px; display:flex; align-items:center; justify-content:center;
+    border:2px solid var(--canvas); pointer-events:none;
+  }
+  .notif-drawer{
+    display:none; flex-direction:column;
+    position:absolute; top:calc(100% + 10px); right:0;
+    width:400px; max-height:calc(100vh - 100px);
+    background:var(--card); border:1px solid var(--line-2);
+    border-radius:var(--r-xl); box-shadow:var(--sh-lg);
+    z-index:200; overflow:hidden;
+  }
+  .notif-drawer.open{ display:flex; }
+  .notif-header{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:18px 20px; border-bottom:1px solid var(--line);
+    background:var(--card); flex-shrink:0;
+  }
+  .notif-scroll{ overflow-y:auto; flex:1; padding:8px 0; }
+  .notif-group-label{ padding:10px 20px 4px; }
+  .notif-group-label .label-sm{ color:var(--ink-3); }
+  .notif-item{
+    display:flex; align-items:flex-start; gap:14px;
+    padding:14px 20px; cursor:pointer; transition:background .12s; position:relative;
+  }
+  .notif-item:hover{ background:var(--well); }
+  .notif-item.unread{ background:color-mix(in srgb, var(--canvas) 60%, transparent); }
+  .notif-item.unread:hover{ background:var(--well); }
+  .nicon{
+    width:36px; height:36px; border-radius:var(--r-md); flex-shrink:0;
+    display:flex; align-items:center; justify-content:center;
+    background:var(--well-2); color:var(--ink-2);
+  }
+  .nicon svg{ width:18px; height:18px; }
+  .nicon.red{ background:var(--red-soft); color:var(--red); }
+  .nicon.gold{ background:var(--gold-soft); color:var(--gold-ink); }
+  .nicon.amber{ background:var(--amber-soft); color:var(--amber); }
+  .notif-body{ flex:1; min-width:0; }
+  .notif-title{ font-size:13.5px; font-weight:600; color:var(--ink); margin-bottom:3px; line-height:1.4; }
+  .notif-sub{ font-size:12px; color:var(--ink-2); line-height:1.45; margin-bottom:5px; }
+  .notif-time{ font-size:11px; color:var(--ink-3); font-weight:500; }
+  .unread-dot{
+    width:8px; height:8px; border-radius:50%; background:var(--red);
+    flex-shrink:0; margin-top:6px;
+  }
+  .notif-footer{ padding:14px 16px; border-top:1px solid var(--line); background:var(--card); flex-shrink:0; }
+
+  /* backdrop */
+  .notif-backdrop{
+    display:none; position:fixed; inset:0; z-index:199;
+  }
+  .notif-backdrop.open{ display:block; }
+  .ag-title{ color:var(--ink); }
+  .ag-arrow{ align-self:center; color:var(--ink-3); opacity:0; transform:translateX(-6px); transition:opacity .16s, transform .16s; font-size:20px; }
+
+  /* ---- Lacey assistive panel ---- */
+  .lacey{ background:#EDEAE3 !important; position:relative; }
+  .lc-head{ display:flex; align-items:center; gap:10px; padding:18px 20px; border-bottom:0.5px solid var(--line-2); flex-shrink:0; background:#EDEAE3; }
+  .lc-avatar{ width:30px; height:30px; border-radius:50%; background:var(--gold); color:var(--ink); font-size:11px; font-weight:700; display:flex; align-items:center; justify-content:center; flex-shrink:0; letter-spacing:.02em; font-family:var(--sans); }
+  .lc-name{ font-size:11px; font-weight:600; letter-spacing:.1em; text-transform:uppercase; color:var(--ink); }
+  .lc-scroll{ flex:1; overflow-y:auto; padding:22px 20px; display:flex; flex-direction:column; gap:0; }
+  .lc-bubble{ background:var(--charcoal); border-radius:3px 14px 14px 14px; padding:13px 15px; margin-bottom:14px; font-size:13px; line-height:1.65; color:var(--on-charcoal); font-style:italic; }
+  .lc-bubble p{ margin:0; }
+  .lc-bubble strong{ font-style:normal; color:var(--gold); font-weight:500; }
+  .lc-section-label{ font-size:9.5px; font-weight:600; text-transform:uppercase; letter-spacing:.12em; color:var(--ink-3); margin-bottom:11px; }
+  .lc-chips{ display:flex; flex-direction:column; gap:8px; margin-bottom:16px; }
+  .lc-chip{ background:var(--canvas); border:0.5px solid var(--line-2); border-radius:20px; padding:10px 16px; font-family:var(--sans); font-size:12px; font-style:italic; color:var(--ink); text-align:left; cursor:pointer; line-height:1.45; display:flex; justify-content:space-between; align-items:center; gap:10px; transition:background .12s, border-color .12s; }
+  .lc-chip:hover{ background:var(--well-2); border-color:var(--gold); }
+  .lc-arrow{ color:var(--gold); font-style:normal; font-weight:600; }
+  .lc-hint{ font-size:11.5px; color:var(--ink-3); line-height:1.5; margin:0 0 0; }
+  .lc-space{ flex:1; min-height:40px; }
+  .lc-foot{ padding:14px 18px 18px; border-top:0.5px solid var(--line-2); background:#EDEAE3; flex-shrink:0; }
+  .lc-search{ display:flex; align-items:center; gap:8px; background:var(--canvas); border:0.5px solid var(--line-2); border-radius:8px; padding:8px 8px 8px 14px; margin-bottom:10px; }
+  .lc-input{ flex:1; border:none; background:transparent; font-family:var(--sans); font-size:12.5px; color:var(--ink); outline:none; }
+  .lc-input::placeholder{ color:var(--ink-3); }
+  .lc-send{ width:28px; height:28px; border-radius:6px; background:var(--gold); color:var(--ink); border:none; font-size:14px; font-weight:700; display:flex; align-items:center; justify-content:center; cursor:pointer; flex-shrink:0; transition:background .12s; }
+  .lc-send:hover{ filter:brightness(.9); }
+  .lc-rules{ font-size:10.5px; color:var(--ink-3); line-height:1.5; margin:0; }
+  .lc-rules a{ color:var(--gold-ink); cursor:default; }
+
+  /* ---- Lacey Edward Green flow ---- */
+  .lc-head{ position:relative; }
+  .lc-back{ display:none; width:26px; height:26px; margin-right:4px; border:none; background:none; color:var(--ink-2); cursor:pointer; align-items:center; justify-content:center; border-radius:50%; flex-shrink:0; transition:background .12s, color .12s; }
+  .lc-back:hover{ background:var(--well); color:var(--ink); }
+  .lc-back.show{ display:inline-flex; }
+  .lc-ctx{ margin-left:auto; font-size:10px; color:var(--ink-3); font-style:italic; text-align:right; max-width:120px; line-height:1.3; }
+  .lc-state{ display:none; }
+  .lc-state.on{ display:block; }
+  @media (prefers-reduced-motion:no-preference){
+    .lc-state.on{ animation:lcfade .3s ease; }
+    @keyframes lcfade{ from{ opacity:0; transform:translateY(6px); } to{ opacity:1; transform:none; } }
+  }
+  .lc-data{ background:var(--canvas); border:0.5px solid var(--line-2); border-radius:10px; padding:12px 14px; margin-bottom:10px; }
+  .lc-drow{ display:flex; justify-content:space-between; align-items:baseline; gap:10px; padding:5px 0; }
+  .lc-dlabel{ font-size:10px; color:var(--ink-2); text-transform:uppercase; letter-spacing:.05em; white-space:nowrap; }
+  .lc-dlabel.good-label{ color:var(--green); } .lc-dlabel.warn-label{ color:var(--red); }
+  .lc-dname{ font-size:12px; color:var(--ink); }
+  .lc-dval{ font-size:12px; font-weight:600; color:var(--ink); font-variant-numeric:tabular-nums; text-align:right; }
+  .lc-dval.warn{ color:var(--red); } .lc-dval.good{ color:var(--green); }
+  .lc-divider{ height:0.5px; background:var(--line-2); margin:8px 0; }
+  .lc-spark{ display:flex; align-items:flex-end; gap:4px; height:36px; margin:2px 0 12px; }
+  .lc-bar{ flex:1; border-radius:2px 2px 0 0; background:var(--line-2); }
+  .lc-bar.hl{ background:var(--gold); }
+  .lc-bar.top{ background:var(--charcoal); }
+  .lc-sugg{ background:var(--canvas); border:0.5px solid var(--line-2); border-left:2.5px solid var(--gold); border-radius:0 8px 8px 0; padding:11px 13px; margin-bottom:10px; }
+  .lc-sugg p{ font-size:11.5px; line-height:1.5; font-style:italic; color:var(--ink); margin:0; }
+  .lc-sugg strong{ font-style:normal; font-weight:600; }
+  .lc-vip{ display:flex; gap:9px; align-items:flex-start; padding:8px 0; border-bottom:0.5px solid var(--line); }
+  .lc-vip:last-of-type{ border-bottom:none; }
+  .lc-vip-av{ width:28px; height:28px; border-radius:50%; background:var(--charcoal); color:var(--gold); font-size:10px; font-weight:600; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+  .lc-vip-meta{ flex:1; min-width:0; }
+  .lc-vip-name{ font-size:12px; font-weight:600; color:var(--ink); }
+  .lc-vip-note{ font-size:10.5px; color:var(--ink-2); font-style:italic; margin-top:1px; line-height:1.35; }
+  .lc-vip-status{ font-size:10px; font-weight:600; flex-shrink:0; margin-left:auto; white-space:nowrap; }
+  .lc-vip-status.good{ color:var(--green); } .lc-vip-status.warn{ color:var(--red); }
+  .lc-btn-primary{ width:100%; background:var(--charcoal); color:var(--on-charcoal); border:none; border-radius:20px; padding:11px; font-family:var(--sans); font-size:12px; font-weight:600; cursor:pointer; margin-bottom:7px; transition:background .14s; }
+  .lc-btn-primary:hover{ background:var(--charcoal-2); }
+  .lc-btn-ghost{ width:100%; background:transparent; color:var(--ink); border:0.5px solid var(--line-2); border-radius:20px; padding:10px; font-family:var(--sans); font-size:11.5px; font-weight:500; cursor:pointer; margin-bottom:7px; transition:background .14s; }
+  .lc-btn-ghost:hover{ background:var(--well); }
+  .lc-btn-dismiss{ width:100%; background:none; border:none; color:var(--ink-2); font-style:italic; font-family:var(--sans); font-size:11.5px; padding:6px; cursor:pointer; }
+  .lc-btn-dismiss:hover{ color:var(--ink); }
+  .lc-eg-card{ transition:border-color .15s, box-shadow .18s; }
+  .lc-eg-card:hover{ border-color:var(--gold); }
+  .lc-toast{ position:absolute; left:16px; right:16px; bottom:104px; background:var(--charcoal); color:var(--on-charcoal); font-size:11.5px; font-style:italic; padding:10px 14px; border-radius:10px; text-align:center; opacity:0; transform:translateY(8px); transition:opacity .25s, transform .25s; pointer-events:none; z-index:20; box-shadow:var(--sh-lg); }
+  .lc-toast.show{ opacity:1; transform:none; }
+</style>
+
+<!-- notification backdrop -->
+<div class="notif-backdrop" id="notifBackdrop" onclick="closeNotif()"></div>
+
+<script src="shell.js"></script>
+<script>
+  function toggleNotif() {
+    var d = document.getElementById('notifDrawer');
+    var b = document.getElementById('notifBackdrop');
+    var isOpen = d.classList.contains('open');
+    if (isOpen) { closeNotif(); } else {
+      d.classList.add('open');
+      b.classList.add('open');
+      document.getElementById('notifBtn').classList.add('active');
+    }
+  }
+  function closeNotif() {
+    document.getElementById('notifDrawer').classList.remove('open');
+    document.getElementById('notifBackdrop').classList.remove('open');
+    document.getElementById('notifBtn').classList.remove('active');
+  }
+  function markAllRead() {
+    document.querySelectorAll('.notif-item.unread').forEach(function(el) {
+      el.classList.remove('unread');
+    });
+    document.querySelectorAll('.unread-dot').forEach(function(el) { el.remove(); });
+    var dot = document.querySelector('.notif-dot');
+    if (dot) dot.remove();
+  }
+
+  LL.init({
+    active: 'hub',
+    title: 'Hub',
+    brand: { mark: 'LAST + LACE', sub: 'Boutique Operations' },
+    badges: { hub: { value: 3, alert: true }, inventory: 12, vip: 5, staff: 2 },
+    lacey: { placeholder: 'Ask Lacey…' }
+  });
+</script>
+<script>
+  /* ---- Lacey Edward Green flow ---- */
+  (function(){
+    var states = {};
+    document.querySelectorAll('.lc-state').forEach(function(s){ states[s.getAttribute('data-lstate')] = s; });
+    var ctx = { '0':'', '1':'Edward Green · context loaded', '2':'Supplier status · urgent', '3':'Sales performance · May', '4':'Customer connections', '5':'Summary · ready to act' };
+    var ph  = { '0':'Ask Lacey…', '1':'Ask Lacey about Edward Green…', '2':'Ask Lacey about Edward Green…', '3':'Ask Lacey about Edward Green…', '4':'Ask Lacey about Edward Green…', '5':'Ask Lacey anything else…' };
+    var hist = [0];
+    var ctxEl = document.getElementById('lcCtx');
+    var backEl = document.getElementById('lcBack');
+    var inputEl = document.getElementById('lcInput');
+    var scrollEl = document.querySelector('.lc-scroll');
+
+    function render(){
+      var cur = hist[hist.length - 1];
+      Object.keys(states).forEach(function(k){ states[k].classList.toggle('on', (+k) === cur); });
+      if (ctxEl) ctxEl.textContent = ctx['' + cur] || '';
+      if (backEl) backEl.classList.toggle('show', cur !== 0);
+      if (inputEl) inputEl.placeholder = ph['' + cur] || 'Ask Lacey…';
+      if (scrollEl) scrollEl.scrollTop = 0;
+    }
+    window.lcGo = function(n){
+      if (n === 0) { hist = [0]; }
+      else if (hist[hist.length - 1] !== n) { hist.push(n); }
+      render();
+    };
+    window.lcBackStep = function(){ if (hist.length > 1) { hist.pop(); render(); } };
+
+    var toastEl = document.getElementById('lcToast'), tTimer;
+    window.lcToast = function(msg){
+      if (!toastEl) return;
+      toastEl.textContent = msg;
+      toastEl.classList.add('show');
+      clearTimeout(tTimer);
+      tTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+    };
+    render();
+  })();
+</script>
+</body>
+</html>

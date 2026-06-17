@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Last + Lace · Prototype Overview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet"/>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --bg:      #F7F4EF;
+    --ink:     #1A1714;
+    --ink-2:   #4A4540;
+    --ink-3:   #8A8480;
+    --gold:    #C4A882;
+    --gold-dk: #9A773F;
+    --card:    #EDEAE3;
+    --line:    #D4C5B0;
+    --line-2:  #E0D6C8;
+    --charcoal:#26221E;
+    --on-ch:   #F4EFE8;
+    --red:     #8B3A2A;
+    --green:   #3A6B4A;
+    --sans:    'Inter', sans-serif;
+    --serif:   'EB Garamond', Georgia, serif;
+    --r:       12px;
+    --r-lg:    16px;
+    --r-full:  999px;
+  }
+
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    min-height: 100vh;
+    padding: 0;
+  }
+
+  /* ── TOP BAR ── */
+  .topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22px 56px;
+    border-bottom: 0.5px solid var(--line-2);
+    position: sticky;
+    top: 0;
+    background: var(--bg);
+    z-index: 10;
+  }
+  .brand {
+    display: flex;
+    align-items: baseline;
+    gap: 14px;
+  }
+  .brand-mark {
+    font-family: var(--serif);
+    font-size: 20px;
+    font-weight: 500;
+    letter-spacing: .04em;
+    color: var(--ink);
+  }
+  .brand-sub {
+    font-size: 11px;
+    color: var(--ink-3);
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    font-weight: 500;
+  }
+  .topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  .proto-badge {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: var(--gold-dk);
+    background: color-mix(in srgb, var(--gold) 18%, transparent);
+    border: 0.5px solid var(--gold);
+    padding: 4px 12px;
+    border-radius: var(--r-full);
+  }
+  .topbar-date {
+    font-size: 11.5px;
+    color: var(--ink-3);
+    font-style: italic;
+    font-family: var(--serif);
+  }
+
+  /* ── HERO ── */
+  .hero {
+    padding: 72px 56px 60px;
+    max-width: 800px;
+  }
+  .hero-label {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+    margin-bottom: 20px;
+  }
+  .hero-title {
+    font-family: var(--serif);
+    font-size: 52px;
+    font-weight: 400;
+    line-height: 1.1;
+    letter-spacing: -.01em;
+    color: var(--ink);
+    margin-bottom: 22px;
+  }
+  .hero-title em {
+    font-style: italic;
+    color: var(--ink-2);
+  }
+  .hero-body {
+    font-size: 15px;
+    line-height: 1.7;
+    color: var(--ink-2);
+    max-width: 560px;
+  }
+
+  /* ── SECTION LABELS ── */
+  .section-wrap {
+    padding: 0 56px 64px;
+  }
+  .section-label {
+    font-size: 9.5px;
+    font-weight: 700;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 0.5px solid var(--line-2);
+  }
+
+  /* ── CARD GRID ── */
+  .card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin-bottom: 48px;
+  }
+  .card-grid.two-col {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* ── PAGE CARD ── */
+  .page-card {
+    background: var(--card);
+    border: 0.5px solid var(--line-2);
+    border-radius: var(--r-lg);
+    padding: 24px 24px 20px;
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    cursor: pointer;
+    transition: border-color .16s, transform .14s, background .14s;
+    position: relative;
+    overflow: hidden;
+  }
+  .page-card:hover {
+    border-color: var(--gold);
+    background: var(--bg);
+    transform: translateY(-2px);
+  }
+  .page-card:active {
+    transform: translateY(0);
+  }
+  .page-card.primary {
+    background: var(--charcoal);
+    border-color: transparent;
+    grid-column: span 3;
+    flex-direction: row;
+    align-items: center;
+    gap: 28px;
+    padding: 28px 32px;
+  }
+  .page-card.primary:hover {
+    background: color-mix(in srgb, var(--charcoal) 90%, var(--gold));
+    border-color: transparent;
+  }
+  .page-card.flagged {
+    border-color: var(--red);
+  }
+  .page-card.flagged:hover {
+    border-color: var(--red);
+  }
+
+  .card-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 18px;
+    flex-shrink: 0;
+  }
+  .card-icon svg { display: block; }
+  .ci-dark  { background: var(--charcoal); }
+  .ci-gold  { background: color-mix(in srgb, var(--gold) 22%, transparent); }
+  .ci-red   { background: color-mix(in srgb, var(--red) 12%, transparent); }
+  .ci-green { background: color-mix(in srgb, var(--green) 12%, transparent); }
+  .ci-mid   { background: var(--line-2); }
+
+  .primary .card-icon { margin-bottom: 0; background: color-mix(in srgb, var(--gold) 18%, transparent); }
+
+  .card-name {
+    font-family: var(--serif);
+    font-size: 22px;
+    font-weight: 400;
+    color: var(--ink);
+    margin-bottom: 6px;
+    line-height: 1.2;
+  }
+  .primary .card-name {
+    font-size: 28px;
+    color: var(--on-ch);
+    margin-bottom: 8px;
+  }
+
+  .card-desc {
+    font-size: 12.5px;
+    color: var(--ink-2);
+    line-height: 1.55;
+    flex: 1;
+  }
+  .primary .card-desc {
+    color: color-mix(in srgb, var(--on-ch) 65%, transparent);
+    font-size: 13px;
+    max-width: 520px;
+  }
+
+  .card-meta {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 16px;
+  }
+  .card-tag {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: .06em;
+    padding: 3px 10px;
+    border-radius: var(--r-full);
+    background: var(--line-2);
+    color: var(--ink-2);
+  }
+  .tag-red   { background: color-mix(in srgb, var(--red) 12%, transparent); color: var(--red); }
+  .tag-gold  { background: color-mix(in srgb, var(--gold) 22%, transparent); color: var(--gold-dk); }
+  .tag-green { background: color-mix(in srgb, var(--green) 12%, transparent); color: var(--green); }
+
+  .card-arrow {
+    margin-left: auto;
+    color: var(--ink-3);
+    font-size: 18px;
+    transition: transform .16s, color .16s;
+  }
+  .page-card:hover .card-arrow { transform: translateX(3px); color: var(--gold-dk); }
+  .primary .card-arrow { color: color-mix(in srgb, var(--on-ch) 50%, transparent); font-size: 22px; }
+  .primary:hover .card-arrow { color: var(--gold); }
+
+  .flag-dot {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: var(--red);
+    flex-shrink: 0;
+  }
+
+  /* ── DETAIL CARDS (smaller) ── */
+  .detail-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+  }
+  .detail-card {
+    background: var(--card);
+    border: 0.5px solid var(--line-2);
+    border-radius: var(--r);
+    padding: 18px 18px 14px;
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    cursor: pointer;
+    transition: border-color .16s, transform .14s;
+  }
+  .detail-card:hover {
+    border-color: var(--gold);
+    transform: translateY(-1px);
+  }
+  .detail-card-name {
+    font-family: var(--serif);
+    font-size: 16px;
+    color: var(--ink);
+    margin-bottom: 5px;
+    line-height: 1.2;
+  }
+  .detail-card-desc {
+    font-size: 11.5px;
+    color: var(--ink-2);
+    line-height: 1.5;
+    flex: 1;
+  }
+  .detail-card-meta {
+    margin-top: 12px;
+    font-size: 10px;
+    font-weight: 600;
+    color: var(--ink-3);
+    letter-spacing: .06em;
+    text-transform: uppercase;
+  }
+
+  /* ── DIVIDER ── */
+  .divider-line {
+    height: 0.5px;
+    background: var(--line-2);
+    margin: 0 56px 48px;
+  }
+
+  /* ── FOOTER ── */
+  .footer {
+    padding: 32px 56px 48px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 0.5px solid var(--line-2);
+  }
+  .footer-left {
+    font-size: 12px;
+    color: var(--ink-3);
+    font-style: italic;
+    font-family: var(--serif);
+    line-height: 1.6;
+  }
+  .footer-right {
+    display: flex;
+    gap: 10px;
+  }
+  .footer-btn {
+    font-family: var(--sans);
+    font-size: 11.5px;
+    font-weight: 600;
+    padding: 8px 18px;
+    border-radius: var(--r-full);
+    border: 0.5px solid var(--line);
+    background: transparent;
+    color: var(--ink-2);
+    cursor: pointer;
+    transition: background .14s, border-color .14s, color .14s;
+    text-decoration: none;
+  }
+  .footer-btn:hover { background: var(--card); border-color: var(--gold); color: var(--ink); }
+  .footer-btn.primary {
+    background: var(--charcoal);
+    color: var(--on-ch);
+    border-color: transparent;
+  }
+  .footer-btn.primary:hover { background: color-mix(in srgb, var(--charcoal) 88%, var(--gold)); }
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark">Last + Lace</span>
+    <span class="brand-sub">Boutique Operations · Marisol Reyes</span>
+  </div>
+  <div class="topbar-right">
+    <span class="topbar-date">June 2026</span>
+    <span class="proto-badge">Prototype</span>
+  </div>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-label">Dashboard Overview</div>
+  <h1 class="hero-title">A boutique that<br/>runs itself. <em>Almost.</em></h1>
+  <p class="hero-body">An agentic operations dashboard for a luxury shoe boutique. Lacey AI handles the routine, flags the exceptions, and keeps Marisol in the decisions that matter. Click any page to explore.</p>
+</div>
+
+<!-- MAIN PAGES -->
+<div class="section-wrap">
+  <div class="section-label">Core pages · 6 screens</div>
+
+  <div class="card-grid">
+
+    <!-- HUB — full width primary -->
+    <a class="page-card primary" href="hub.html">
+      <div class="card-icon ci-gold">
+        <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="var(--gold)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2" y="2" width="7" height="7" rx="1.5"/>
+          <rect x="11" y="2" width="7" height="7" rx="1.5"/>
+          <rect x="2" y="11" width="7" height="7" rx="1.5"/>
+          <rect x="11" y="11" width="7" height="7" rx="1.5"/>
+        </svg>
+      </div>
+      <div style="flex:1">
+        <div class="card-name">Daily Insight Hub</div>
+        <div class="card-desc">Marisol's morning command centre — what Lacey handled overnight, what needs a decision today, store health at a glance, and today's agenda. The agentic + assistive Lacey flow lives here.</div>
+        <div class="card-meta">
+          <span class="card-tag tag-gold">Entry point</span>
+          <span class="card-tag tag-red">3 urgent</span>
+          <span class="card-tag">Lacey flow · 5 states</span>
+        </div>
+      </div>
+      <span class="card-arrow">→</span>
+    </a>
+
+    <!-- INVENTORY -->
+    <a class="page-card" href="inventory.html">
+      <div class="card-icon ci-mid">
+        <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="var(--ink-2)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 7h14M3 7V16a1 1 0 001 1h12a1 1 0 001-1V7M3 7l2-4h10l2 4"/>
+          <path d="M8 11h4"/>
+        </svg>
+      </div>
+      <div class="card-name">Inventory Directory</div>
+      <div class="card-desc">Current stock, pending transfers, held reorders. The agentic Lacey strip shows what moved overnight and what's waiting for approval.</div>
+      <div class="card-meta">
+        <span class="card-tag">3 tabs</span>
+        <span class="card-tag tag-red">12 flags</span>
+      </div>
+      <span class="card-arrow">→</span>
+    </a>
+
+    <!-- VIP CLIENTS -->
+    <a class="page-card" href="vip-health.html">
+      <div class="card-icon ci-gold">
+        <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="var(--gold-dk)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M10 2l2.4 4.8 5.3.8-3.9 3.7.9 5.3L10 14.1l-4.7 2.5.9-5.3L2.3 7.6l5.3-.8z"/>
+        </svg>
+      </div>
+      <div class="card-name">VIP Clients</div>
+      <div class="card-desc">Intervention queue for lapsed clients, loyalty overview, and Lacey's relationship intelligence — draft-ready outreach and tier risk at a glance.</div>
+      <div class="card-meta">
+        <span class="card-tag">2 tabs</span>
+        <span class="card-tag tag-red">5 urgent</span>
+      </div>
+      <span class="card-arrow">→</span>
+    </a>
+
+    <!-- STAFF -->
+    <a class="page-card" href="staff.html">
+      <div class="card-icon ci-mid">
+        <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="var(--ink-2)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="8" cy="6" r="3"/>
+          <path d="M2 18c0-3.3 2.7-6 6-6"/>
+          <circle cx="15" cy="10" r="2.5"/>
+          <path d="M11.5 18c0-2.5 1.6-4.5 3.5-4.5s3.5 2 3.5 4.5"/>
+        </svg>
+      </div>
+      <div class="card-name">Your Team</div>
+      <div class="card-desc">Performance by associate across all three stores. Lacey surfaces coaching patterns — Riverside as a culture signal, not just individual numbers.</div>
+      <div class="card-meta">
+        <span class="card-tag">All Associates</span>
+        <span class="card-tag tag-red">2 flags</span>
+      </div>
+      <span class="card-arrow">→</span>
+    </a>
+
+    <!-- TEAMS CHAT -->
+    <a class="page-card" href="teams-chat.html">
+      <div class="card-icon ci-mid">
+        <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="var(--ink-2)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M18 5H2a1 1 0 00-1 1v8a1 1 0 001 1h3l3 3 3-3h7a1 1 0 001-1V6a1 1 0 00-1-1z"/>
+        </svg>
+      </div>
+      <div class="card-name">Teams &amp; Messages</div>
+      <div class="card-desc">Marisol's message thread with her store managers. Lacey's assistive panel suggests replies and surfaces relevant context from across the dashboard.</div>
+      <div class="card-meta">
+        <span class="card-tag">3 managers</span>
+      </div>
+      <span class="card-arrow">→</span>
+    </a>
+
+    <!-- RIVERSIDE -->
+    <a class="page-card flagged" href="riverside.html">
+      <div class="card-icon ci-red">
+        <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="var(--red)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M10 3L2 17h16L10 3z"/>
+          <path d="M10 9v4M10 15v.5"/>
+        </svg>
+      </div>
+      <div class="card-name">Riverside Boutique</div>
+      <div class="card-desc">The struggling location — down 12.8%. Conversion problem, not traffic. Lacey's assistive panel surfaces the root cause and gives Marisol actionable options.</div>
+      <div class="card-meta">
+        <span class="flag-dot"></span>
+        <span class="card-tag tag-red">Under review</span>
+        <span class="card-tag">↓ 12.8%</span>
+      </div>
+      <span class="card-arrow">→</span>
+    </a>
+
+  </div>
+
+  <!-- DETAIL PAGES -->
+  <div class="section-label">Detail pages · 2 screens</div>
+  <div class="detail-grid" style="margin-bottom:48px">
+    <a class="detail-card" href="staff-profile.html">
+      <div class="detail-card-name">Theo Park · Staff Profile</div>
+      <div class="detail-card-desc">Top associate at Flagship. Lacey surfaces retention risk and a mentorship pairing opportunity.</div>
+      <div class="detail-card-meta">Staff · S001</div>
+    </a>
+    <a class="detail-card" href="client-profile.html">
+      <div class="detail-card-name">Client Profile</div>
+      <div class="detail-card-desc">Deep dive on a single VIP client — purchase history, stylist notes, and outreach context.</div>
+      <div class="detail-card-meta">VIP · Flagship</div>
+    </a>
+    <a class="detail-card" style="border-style:dashed; opacity:.55; cursor:not-allowed">
+      <div class="detail-card-name">Integrations</div>
+      <div class="detail-card-desc">Coming soon — connected platforms and data sources.</div>
+      <div class="detail-card-meta">Studio</div>
+    </a>
+    <a class="detail-card" style="border-style:dashed; opacity:.55; cursor:not-allowed">
+      <div class="detail-card-name">Settings</div>
+      <div class="detail-card-desc">Coming soon — Lacey's 8 rules, notification preferences, and store configuration.</div>
+      <div class="detail-card-meta">Studio</div>
+    </a>
+  </div>
+
+  <!-- MOBILE -->
+  <div class="section-label">Mobile flows · design</div>
+  <div class="detail-grid">
+    <a class="detail-card" href="../design/Mobile.html">
+      <div class="detail-card-name">Mobile · All Screens</div>
+      <div class="detail-card-desc">4 mobile screens — Hub, Riverside alert, Lacey chat, and VIP quick view.</div>
+      <div class="detail-card-meta">iOS · design</div>
+    </a>
+    <a class="detail-card" href="../design/Mobile Flow.html">
+      <div class="detail-card-name">Mobile Flow</div>
+      <div class="detail-card-desc">Tappable mobile prototype of the core Lacey interaction flow.</div>
+      <div class="detail-card-meta">iOS · prototype</div>
+    </a>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-left">
+    Last + Lace · Boutique Operations Dashboard<br/>
+    Designed for Marisol Reyes · 3 locations · Lacey AI
+  </div>
+  <div class="footer-right">
+    <a class="footer-btn" href="../archive/Hub - Before.html">View before / after</a>
+    <a class="footer-btn primary" href="hub.html">Enter the dashboard →</a>
+  </div>
+</footer>
+
+</body>
+</html>

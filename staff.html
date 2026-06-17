@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Staff · Last + Lace</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="app.css"/>
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar" data-ll-nav></aside>
+
+  <main class="main" data-screen-label="Staff Excellence">
+    <header class="topbar">
+      <div class="breadcrumb">
+        <span class="crumb">Studio</span><span class="sep">/</span>
+        <span class="crumb current" id="tabLabel">Staff Excellence</span>
+      </div>
+      <div class="row gap2">
+        <button class="iconbtn"><span class="ic" data-ic="search"></span></button>
+        <button class="iconbtn"><span class="ic" data-ic="bell"></span></button>
+      </div>
+    </header>
+
+    <div class="canvas">
+      <div class="canvas-inner stack" style="gap:0">
+
+        <!-- HERO -->
+        <section class="rise">
+          <h1 class="display-lg" style="margin-bottom:10px">Your Team</h1>
+          <p class="text-lg t-2" style="max-width:580px; margin:0 0 22px">People, not metrics &mdash; Lacey notices patterns so your conversations stay human.</p>
+        </section>
+
+        <!-- PILL TABS -->
+        <div class="tabs-wrap">
+          <div class="tabs-pill">
+            <button class="tab-pill active" onclick="switchTab('performance', this)">All Associates</button>
+            <button class="tab-pill" onclick="switchTab('coaching', this)">Coaching Watch</button>
+            <button class="tab-pill" onclick="switchTab('scheduling', this)">Scheduling</button>
+          </div>
+        </div>
+
+        <!-- ============ TAB: PERFORMANCE ============ -->
+        <div id="tab-performance" class="stack" style="gap:24px">
+
+          <!-- LACEY NOTICED STRIP -->
+          <section class="rise al-strip">
+            <div class="al-head">
+              <span class="al-label">Lacey · noticed this week</span>
+              <span class="al-link">View full log &rarr;</span>
+            </div>
+            <div class="al-row">
+              <span class="al-mark eye"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M1.5 12S5.5 5 12 5s10.5 7 10.5 7-4 7-10.5 7S1.5 12 1.5 12z"/><circle cx="12" cy="12" r="3"/></svg></span>
+              <span class="al-text"><strong>Sebastián Russo</strong> logged 'needs coaching on close' 3&times; in May &mdash; same pattern as last month</span>
+            </div>
+            <div class="al-row">
+              <span class="al-mark eye"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M1.5 12S5.5 5 12 5s10.5 7 10.5 7-4 7-10.5 7S1.5 12 1.5 12z"/><circle cx="12" cy="12" r="3"/></svg></span>
+              <span class="al-text"><strong>Renée Fontaine</strong>, <strong>Ezra Aldridge</strong>, and <strong>Cordelia Devereux</strong> all processed returns that eroded net revenue &mdash; product knowledge gap likely</span>
+            </div>
+            <div class="al-row">
+              <span class="al-mark eye"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M1.5 12S5.5 5 12 5s10.5 7 10.5 7-4 7-10.5 7S1.5 12 1.5 12z"/><circle cx="12" cy="12" r="3"/></svg></span>
+              <span class="al-text"><strong>Eleanor Pemberton</strong>'s avg basket ($897) vs <strong>Theo Park</strong>'s ($1,093) &mdash; a mentorship pairing could close that gap</span>
+            </div>
+            <div class="al-row">
+              <span class="al-mark warn">&#9888;</span>
+              <span class="al-text"><strong>Riverside</strong> team all below benchmark &mdash; Tobias, Eleanor, Sebastián, Léon, Cordelia. This is a culture signal, not just individual performance <span class="al-cta">[Discuss]</span></span>
+            </div>
+          </section>
+
+          <!-- FLAGSHIP -->
+          <section class="rise">
+            <div class="store-head">
+              <span class="store-name">Flagship</span>
+              <span class="sbadge done">Above benchmark</span>
+              <span class="store-mgr">Manager: Annika Lindqvist</span>
+            </div>
+
+            <a class="srow" href="staff-profile.html">
+              <span class="srow-num">01</span>
+              <span class="avatar avatar-md">TP</span>
+              <div class="srow-id"><div class="srow-name">Theo Park</div><div class="srow-role">Senior Associate · S001 · 5 yrs</div></div>
+              <div class="srow-goal"><div class="gl"><span class="label-sm t-2">vs $20k goal</span><span class="text-xs fw6 t-green">115%</span></div><div class="bar"><i class="green" style="width:100%"></i></div></div>
+              <span class="srow-rev">$23,038</span>
+              <span class="ic t-3 chev" data-ic="chevron"></span>
+            </a>
+
+            <a class="srow" href="staff-profile.html">
+              <span class="srow-num">02</span>
+              <span class="avatar avatar-sm">CO</span>
+              <div class="srow-id"><div class="srow-name">Camille Okafor</div><div class="srow-role">Sales Associate · S002 · 3 yrs</div></div>
+              <div class="srow-goal"><div class="gl"><span class="label-sm t-2">vs $15k goal</span><span class="text-xs fw6 t-green">88%</span></div><div class="bar"><i class="green" style="width:88%"></i></div></div>
+              <span class="srow-rev">$13,200</span>
+              <span class="ic t-3 chev" data-ic="chevron"></span>
+            </a>
+
+            <a class="srow coach" href="staff-profile.html">
+              <span class="srow-num">05</span>
+              <span class="avatar avatar-sm">RF</span>
+              <div class="srow-id"><div class="srow-name">Renée Fontaine <span class="flagb returns">3 returns</span></div><div class="srow-role">Sales Associate · S005 · 1 yr</div></div>
+              <div class="srow-goal"><div class="gl"><span class="label-sm t-2">vs $8k goal</span><span class="text-xs fw6 t-amber">14%</span></div><div class="bar"><i class="amber" style="width:14%"></i></div></div>
+              <span class="srow-rev warn">$1,129</span>
+              <span class="ic t-3 chev" data-ic="chevron"></span>
+            </a>
+          </section>
+
+          <!-- HIGHLAND PARK -->
+          <section class="rise">
+            <div class="store-head">
+              <span class="store-name">Highland Park</span>
+              <span class="sbadge pending">On benchmark</span>
+              <span class="store-mgr">Manager: Saoirse Hartwell</span>
+            </div>
+
+            <a class="srow" href="staff-profile.html">
+              <span class="srow-num">06</span>
+              <span class="avatar avatar-sm">CB</span>
+              <div class="srow-id"><div class="srow-name">Caspian Beaumont</div><div class="srow-role">Sales Associate · S016 · 3 yrs</div></div>
+              <div class="srow-goal"><div class="gl"><span class="label-sm t-2">vs $10k goal</span><span class="text-xs fw6 t-amber">63%</span></div><div class="bar"><i class="amber" style="width:63%"></i></div></div>
+              <span class="srow-rev">$6,347</span>
+              <span class="ic t-3 chev" data-ic="chevron"></span>
+            </a>
+
+            <a class="srow coach" href="staff-profile.html">
+              <span class="srow-num">08</span>
+              <span class="avatar avatar-sm">YT</span>
+              <div class="srow-id"><div class="srow-name">Yuki Tanaka <span class="flagb pair">Pairing suggested</span></div><div class="srow-role">Sales Associate · S015 · 3 yrs</div></div>
+              <div class="srow-goal"><div class="gl"><span class="label-sm t-2">vs $9k goal</span><span class="text-xs fw6 t-amber">39%</span></div><div class="bar"><i class="amber" style="width:39%"></i></div></div>
+              <span class="srow-rev">$3,544</span>
+              <span class="ic t-3 chev" data-ic="chevron"></span>
+            </a>
+          </section>
+
+          <!-- RIVERSIDE -->
+          <section class="rise">
+            <div class="store-head">
+              <span class="store-name" style="color:var(--red)">Riverside</span>
+              <span class="sbadge warn">Below benchmark</span>
+              <span class="store-mgr">Manager: Tobias Greenwood</span>
+            </div>
+
+            <a class="srow flag" href="staff-profile.html">
+              <span class="srow-num">11</span>
+              <span class="avatar avatar-sm">SR</span>
+              <div class="srow-id"><div class="srow-name">Sebastián Russo <span class="flagb coach">3× coaching flag</span></div><div class="srow-role">Sales Associate · S021 · 2 yrs</div></div>
+              <div class="srow-goal"><div class="gl"><span class="label-sm t-2">vs $6.5k goal</span><span class="text-xs fw6 t-amber">72%</span></div><div class="bar"><i class="amber" style="width:72%"></i></div></div>
+              <span class="srow-rev">$4,656</span>
+              <span class="ic t-3 chev" data-ic="chevron"></span>
+            </a>
+
+            <a class="srow flag" href="staff-profile.html">
+              <span class="srow-num">12</span>
+              <span class="avatar avatar-sm">EP</span>
+              <div class="srow-id"><div class="srow-name">Eleanor Pemberton <span class="flagb pair">Pairing suggested</span></div><div class="srow-role">Senior Associate · S020 · 3 yrs</div></div>
+              <div class="srow-goal"><div class="gl"><span class="label-sm t-2">vs $8k goal</span><span class="text-xs fw6 t-amber">57%</span></div><div class="bar"><i class="amber" style="width:57%"></i></div></div>
+              <span class="srow-rev">$4,534</span>
+              <span class="ic t-3 chev" data-ic="chevron"></span>
+            </a>
+
+            <a class="srow" href="staff-profile.html">
+              <span class="srow-num">13</span>
+              <span class="avatar avatar-sm">LH</span>
+              <div class="srow-id"><div class="srow-name">Léon Halvorsen</div><div class="srow-role">Sales Associate · S023 · 1 yr</div></div>
+              <div class="srow-goal"><div class="gl"><span class="label-sm t-2">vs $6k goal</span><span class="text-xs fw6 t-amber">53%</span></div><div class="bar"><i class="amber" style="width:53%"></i></div></div>
+              <span class="srow-rev">$3,200</span>
+              <span class="ic t-3 chev" data-ic="chevron"></span>
+            </a>
+
+            <a class="srow flag" href="staff-profile.html">
+              <span class="srow-num">14</span>
+              <span class="avatar avatar-sm">CD</span>
+              <div class="srow-id"><div class="srow-name">Cordelia Devereux <span class="flagb returns">1 return</span></div><div class="srow-role">Sales Associate · S022 · 2 yrs</div></div>
+              <div class="srow-goal"><div class="gl"><span class="label-sm t-2">vs $6k goal</span><span class="text-xs fw6 t-amber">48%</span></div><div class="bar"><i class="amber" style="width:48%"></i></div></div>
+              <span class="srow-rev warn">$2,895</span>
+              <span class="ic t-3 chev" data-ic="chevron"></span>
+            </a>
+          </section>
+
+          <!-- LACEY TEAM INSIGHT -->
+          <section class="rise ti-block">
+            <div class="ti-head">
+              <span class="ti-label">Lacey · Team Insight</span>
+              <span class="ti-date">Jun 3, 2026</span>
+            </div>
+            <p class="ti-sub">Pattern noticed across Riverside · shared for your awareness</p>
+            <p class="ti-body"><strong>Sebastián Russo</strong> has logged 'needs coaching on close' three times in May. <strong>Renée Fontaine</strong> processed three returns against near-benchmark revenue. These aren't performance problems &mdash; they're training gaps. The conversation is yours to have. I can help you prepare for it.</p>
+          </section>
+
+        </div>
+
+        <!-- ============ TAB: COACHING WATCH (placeholder) ============ -->
+        <div id="tab-coaching" class="tab-empty" style="display:none">
+          <span class="ic" data-ic="groups"></span>
+          <p class="display-xs">Coaching Watch</p>
+          <p class="text-sm t-2">Coming soon &mdash; a focused view of coaching flags over time.</p>
+        </div>
+
+        <!-- ============ TAB: SCHEDULING (placeholder) ============ -->
+        <div id="tab-scheduling" class="tab-empty" style="display:none">
+          <span class="ic" data-ic="calendar"></span>
+          <p class="display-xs">Scheduling</p>
+          <p class="text-sm t-2">Coming soon &mdash; shift coverage and availability across the three stores.</p>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- LACEY PANEL (assistive) -->
+  <aside class="lacey">
+    <div class="lc-head">
+      <div class="lc-avatar">L</div>
+      <span class="lc-name">Lacey AI</span>
+      <span class="lc-ctx">Staff · today</span>
+    </div>
+    <div class="lc-scroll">
+
+      <div class="lc-bubble">"I noticed a few patterns this week worth your attention. <strong>Riverside</strong> is the bigger story &mdash; it's not one person underperforming, it's the whole store. That's a culture conversation, not a coaching one. Want me to help you think through it?"</div>
+
+      <div class="chips-label-x">Explore with Lacey</div>
+      <div class="lc-chips">
+        <button class="lc-chip" onclick="staffToast('Let&#39;s think through Riverside together…')"><span>Help me think through Riverside</span><span class="ar">&rarr;</span></button>
+        <button class="lc-chip" onclick="staffToast('Prepping you for Sebastián&#39;s 1:1…')"><span>Prep me for Sebastián's 1:1</span><span class="ar">&rarr;</span></button>
+        <button class="lc-chip" onclick="staffToast('Pulling the returns pattern across the team…')"><span>Tell me about the returns pattern</span><span class="ar">&rarr;</span></button>
+        <button class="lc-chip" onclick="staffToast('Showing the Eleanor + Theo pairing…')"><span>Show the Eleanor + Theo pairing</span><span class="ar">&rarr;</span></button>
+      </div>
+
+      <div class="lc-divider"></div>
+
+      <div class="lc-gold">"Pair <strong>Eleanor Pemberton</strong> with <strong>Theo Park</strong> for high-ticket closing workshops. His avg basket is $1,093 vs her $897 &mdash; the gap is closeable."</div>
+      <div class="lc-chips">
+        <button class="lc-chip" onclick="staffToast('Pairing initiated · both notified.')"><span>Initiate the pairing</span><span class="ar">&rarr;</span></button>
+        <button class="lc-chip" onclick="location.href='staff-profile.html'"><span>Show me both profiles</span><span class="ar">&rarr;</span></button>
+      </div>
+
+      <div class="lc-divider"></div>
+
+      <div class="lc-note">
+        <span class="lc-note-label">A note on this page</span>
+        <p class="lc-note-body">"These are people, not inventory. Lacey surfaces patterns &mdash; the conversation is always yours. I won't message your staff, evaluate their futures, or make decisions about their roles."</p>
+        <p class="lc-note-foot">Coaching conversations stay human · always</p>
+      </div>
+
+    </div>
+    <div class="lc-foot">
+      <div class="lc-search">
+        <input type="text" class="lc-input" placeholder="Ask Lacey about your team&hellip;"/>
+        <button class="lc-send">&rarr;</button>
+      </div>
+      <p class="lc-rules"><em>Working from 8 rules you've set · <a href="#">Review &rarr;</a></em></p>
+    </div>
+  </aside>
+</div>
+
+<div class="staff-toast" id="staffToast"></div>
+
+<style>
+  /* ---- Pill tabs ---- */
+  .tabs-wrap{ padding:12px 0 0; }
+  .tabs-pill{ display:inline-flex; gap:2px; background:var(--well); border-radius:var(--r-full); padding:3px; margin-bottom:22px; }
+  .tab-pill{ font-family:var(--sans); font-size:12px; font-weight:600; letter-spacing:.02em; color:var(--ink-2); background:transparent; border:none; padding:8px 18px; border-radius:var(--r-full); cursor:pointer; white-space:nowrap; transition:background .14s, color .14s; }
+  .tab-pill:hover{ color:var(--ink); }
+  .tab-pill.active{ background:var(--charcoal); color:var(--on-charcoal); }
+
+  /* ---- Lacey noticed strip ---- */
+  .al-strip{ background:var(--charcoal); border-radius:var(--r-card); padding:16px 20px; }
+  .al-head{ display:flex; align-items:center; justify-content:space-between; margin-bottom:12px; }
+  .al-label{ font-size:10px; font-weight:600; text-transform:uppercase; letter-spacing:.1em; color:var(--on-charcoal-2); }
+  .al-link{ font-size:11px; font-weight:600; font-style:italic; color:var(--gold); cursor:pointer; }
+  .al-row{ display:flex; gap:11px; align-items:flex-start; margin-bottom:9px; font-size:13px; line-height:1.5; }
+  .al-row:last-child{ margin-bottom:0; }
+  .al-mark{ flex-shrink:0; width:16px; display:flex; align-items:center; justify-content:center; }
+  .al-mark svg{ width:15px; height:15px; display:block; }
+  .al-mark.eye{ color:var(--gold); margin-top:1px; }
+  .al-mark.warn{ color:var(--on-charcoal); font-size:13px; font-weight:700; }
+  .al-text{ color:var(--on-charcoal); font-style:italic; }
+  .al-text strong{ font-style:normal; color:var(--gold); font-weight:500; }
+  .al-cta{ color:var(--gold); font-style:normal; font-weight:600; cursor:pointer; }
+
+  /* ---- Store sections ---- */
+  .store-head{ display:flex; align-items:center; gap:12px; margin-bottom:12px; padding-bottom:11px; border-bottom:1px solid var(--line); }
+  .store-name{ font-size:11px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--ink); }
+  .store-mgr{ margin-left:auto; font-size:12px; font-style:italic; color:var(--ink-3); }
+  .sbadge{ font-size:10px; font-weight:600; letter-spacing:.03em; padding:3px 9px; border-radius:var(--r-full); white-space:nowrap; }
+  .sbadge.done{ background:#E1F5EE; color:#085041; }
+  .sbadge.pending{ background:#FAEEDA; color:#633806; }
+  .sbadge.warn{ background:#FAECE7; color:#712B13; }
+
+  /* ---- Staff rows ---- */
+  .srow{ display:flex; align-items:center; gap:16px; padding:13px 18px; background:var(--card); border:1px solid var(--line); border-radius:var(--r-md); margin-bottom:6px; text-decoration:none; transition:border-color .14s, box-shadow .18s; }
+  .srow:hover{ border-color:var(--line-2); box-shadow:var(--sh-xs); }
+  .srow.coach{ border-left:2.5px solid var(--gold); }
+  .srow.flag{ border-left:2.5px solid var(--red); }
+  .srow-num{ font-family:var(--serif); font-size:14px; color:var(--ink-3); width:20px; flex-shrink:0; font-variant-numeric:tabular-nums; }
+  .srow-id{ flex:1; min-width:0; }
+  .srow-name{ font-size:13.5px; font-weight:600; color:var(--ink); display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+  .srow-role{ font-size:11.5px; color:var(--ink-2); margin-top:2px; }
+  .srow-goal{ width:180px; flex-shrink:0; }
+  .srow-goal .gl{ display:flex; justify-content:space-between; align-items:baseline; margin-bottom:5px; }
+  .srow-goal .label-sm{ white-space:nowrap; }
+  .srow-rev{ font-family:var(--serif); font-size:19px; font-weight:500; width:84px; text-align:right; flex-shrink:0; font-variant-numeric:tabular-nums; color:var(--ink); }
+  .srow-rev.warn{ color:var(--red); }
+  .srow .chev svg{ width:18px; height:18px; }
+  .flagb{ font-size:9.5px; font-weight:600; letter-spacing:.02em; padding:2px 8px; border-radius:var(--r-full); white-space:nowrap; }
+  .flagb.returns{ background:#FAECE7; color:#712B13; }
+  .flagb.coach{ background:#FAEEDA; color:#633806; }
+  .flagb.pair{ background:#FAEEDA; color:#633806; }
+
+  /* ---- Team insight block ---- */
+  .ti-block{ background:var(--charcoal); border-radius:var(--r-card); padding:20px 22px; }
+  .ti-head{ display:flex; align-items:center; gap:10px; margin-bottom:6px; }
+  .ti-label{ font-size:9.5px; font-weight:600; text-transform:uppercase; letter-spacing:.1em; color:var(--on-charcoal-2); }
+  .ti-date{ font-size:9.5px; font-weight:600; text-transform:uppercase; letter-spacing:.1em; color:var(--gold); }
+  .ti-sub{ font-size:11px; font-style:italic; color:var(--on-charcoal-2); margin:0 0 12px; }
+  .ti-body{ font-size:14px; font-style:italic; line-height:1.6; color:var(--on-charcoal); margin:0; }
+  .ti-body strong{ font-style:normal; color:var(--gold); font-weight:500; }
+
+  /* ---- Placeholder tabs ---- */
+  .tab-empty{ display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; text-align:center; padding:90px 20px; color:var(--ink-2); }
+  .tab-empty .ic svg{ width:30px; height:30px; }
+  .tab-empty .ic{ color:var(--ink-3); margin-bottom:4px; }
+  .tab-empty .display-xs{ color:var(--ink); }
+
+  /* ---- Assistive Lacey panel ---- */
+  .lc-head{ display:flex; align-items:center; gap:10px; padding:18px 20px; border-bottom:0.5px solid var(--line-2); flex-shrink:0; background:var(--card-2); }
+  .lc-avatar{ width:30px; height:30px; border-radius:50%; background:var(--gold); color:var(--ink); font-size:11px; font-weight:700; display:flex; align-items:center; justify-content:center; flex-shrink:0; letter-spacing:.02em; }
+  .lc-name{ font-size:11px; font-weight:600; letter-spacing:.1em; text-transform:uppercase; color:var(--ink); }
+  .lc-ctx{ margin-left:auto; font-size:10px; color:var(--ink-3); font-style:italic; }
+  .lc-scroll{ flex:1; overflow-y:auto; padding:18px; display:flex; flex-direction:column; gap:0; }
+  .lc-bubble{ background:var(--charcoal); border-radius:3px 14px 14px 14px; padding:13px 15px; margin-bottom:16px; font-size:12.5px; line-height:1.65; color:var(--on-charcoal); font-style:italic; }
+  .lc-bubble strong{ font-style:normal; color:var(--gold); font-weight:500; }
+  .chips-label-x{ font-size:10px; font-weight:600; text-transform:uppercase; letter-spacing:.1em; color:var(--ink-3); margin-bottom:10px; }
+  .lc-chips{ display:flex; flex-direction:column; gap:8px; }
+  .lc-chip{ background:var(--card); border:0.5px solid var(--line-2); border-radius:20px; padding:10px 14px; font-family:var(--sans); font-size:12px; font-style:italic; color:var(--ink); cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:10px; text-align:left; transition:background .14s, border-color .14s; }
+  .lc-chip:hover{ background:var(--well); border-color:var(--gold); }
+  .lc-chip .ar{ font-style:normal; color:var(--gold-ink); font-weight:600; }
+  .lc-divider{ height:0.5px; background:var(--line-2); margin:16px 0; }
+  .lc-gold{ background:var(--card); border:0.5px solid var(--line-2); border-left:2.5px solid var(--gold); border-radius:0 8px 8px 0; padding:11px 13px; font-size:12px; color:var(--ink); line-height:1.55; font-style:italic; margin-bottom:10px; }
+  .lc-gold strong{ font-style:normal; font-weight:600; }
+  .lc-note{ background:var(--card); border:0.5px solid var(--line-2); border-radius:8px; padding:13px 14px; }
+  .lc-note-label{ font-size:9px; font-weight:600; text-transform:uppercase; letter-spacing:.1em; color:var(--ink-2); display:block; margin-bottom:8px; }
+  .lc-note-body{ font-size:12px; font-style:italic; line-height:1.6; color:var(--ink); margin:0 0 8px; }
+  .lc-note-foot{ font-size:11px; font-style:italic; color:var(--red); margin:0; }
+  .lc-foot{ padding:14px 18px 18px; border-top:1px solid var(--line); background:var(--card-2); flex-shrink:0; }
+  .lc-search{ display:flex; align-items:center; gap:8px; background:var(--card); border:1px solid var(--line-2); border-radius:8px; padding:8px 8px 8px 14px; margin-bottom:10px; }
+  .lc-input{ flex:1; border:none; background:transparent; font-family:var(--sans); font-size:12.5px; color:var(--ink); outline:none; }
+  .lc-input::placeholder{ color:var(--ink-3); }
+  .lc-send{ width:28px; height:28px; border-radius:6px; background:var(--gold); color:var(--ink); border:none; font-size:14px; font-weight:700; display:flex; align-items:center; justify-content:center; cursor:pointer; flex-shrink:0; }
+  .lc-send:hover{ filter:brightness(.92); }
+  .lc-rules{ font-size:10.5px; color:var(--ink-2); line-height:1.5; margin:0; font-style:italic; }
+  .lc-rules a{ color:var(--gold-ink); font-style:normal; cursor:pointer; }
+
+  /* ---- Toast ---- */
+  .staff-toast{ position:fixed; left:50%; bottom:28px; transform:translate(-50%,12px); background:var(--charcoal); color:var(--on-charcoal); font-size:12px; font-style:italic; padding:11px 16px; border-radius:10px; opacity:0; pointer-events:none; transition:opacity .25s, transform .25s; z-index:300; box-shadow:var(--sh-lg); }
+  .staff-toast.show{ opacity:1; transform:translate(-50%,0); }
+</style>
+
+<script src="shell.js"></script>
+<script>
+  function switchTab(tab, btn) {
+    document.querySelectorAll('.tab-pill').forEach(function(b){ b.classList.remove('active'); });
+    if (btn) btn.classList.add('active');
+    document.getElementById('tab-performance').style.display = tab === 'performance' ? '' : 'none';
+    document.getElementById('tab-coaching').style.display    = tab === 'coaching'    ? 'flex' : 'none';
+    document.getElementById('tab-scheduling').style.display  = tab === 'scheduling'  ? 'flex' : 'none';
+    var labels = { performance:'Staff Excellence', coaching:'Coaching Watch', scheduling:'Scheduling' };
+    document.getElementById('tabLabel').textContent = labels[tab] || 'Staff Excellence';
+    var c = document.querySelector('.canvas'); if (c) c.scrollTop = 0;
+  }
+
+  var staffToastEl, staffToastT;
+  function staffToast(msg){ staffToastEl = staffToastEl || document.getElementById('staffToast'); if(!staffToastEl) return; staffToastEl.textContent = msg; staffToastEl.classList.add('show'); clearTimeout(staffToastT); staffToastT = setTimeout(function(){ staffToastEl.classList.remove('show'); }, 2400); }
+
+  LL.init({
+    active: 'staff',
+    title: 'Staff',
+    brand: { mark: 'LAST + LACE', sub: 'Boutique Operations' },
+    badges: { hub: { value: 3, alert: true }, inventory: 12, vip: 5, staff: 2 },
+    lacey: { sub: 'Excellence Intelligence', placeholder: 'Ask Lacey about your team\u2026' }
+  });
+</script>
+</body>
+</html>

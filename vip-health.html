@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>VIP Clients · Last + Lace</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="app.css"/>
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar" data-ll-nav></aside>
+
+  <main class="main" data-screen-label="VIP Relationship Health">
+    <header class="topbar">
+      <div class="breadcrumb">
+        <span class="crumb">Portfolio</span><span class="sep">/</span>
+        <span class="crumb current" id="tabLabel">Intervention Queue</span>
+      </div>
+      <div class="row gap2">
+        <button class="iconbtn"><span class="ic" data-ic="search"></span></button>
+        <button class="iconbtn"><span class="ic" data-ic="bell"></span></button>
+        <button class="iconbtn"><span class="ic" data-ic="share"></span></button>
+      </div>
+    </header>
+
+    <div class="canvas">
+      <div class="canvas-inner stack" style="gap:0">
+
+        <!-- HERO (shared) -->
+        <section class="rise" style="padding-top:8px">
+          <h1 class="display-lg" style="margin-bottom:10px">VIP Clients</h1>
+          <p class="text-lg t-2" style="max-width:560px; margin:0 0 24px">Relationship health, lapse risk, and loyalty across 200 clients and all three boutiques.</p>
+          <div class="row" style="gap:36px">
+            <div class="stack" style="gap:4px"><span class="label-sm t-2">Active Clients</span><span class="stat" style="font-size:26px">200</span></div>
+            <div class="divider" style="width:1px; height:42px; align-self:center"></div>
+            <div class="stack" style="gap:4px"><span class="label-sm t-2">Lapsed</span><span class="stat t-red" style="font-size:26px">38</span></div>
+            <div class="divider" style="width:1px; height:42px; align-self:center"></div>
+            <div class="stack" style="gap:4px"><span class="label-sm t-2">VIP Tier</span><span class="stat t-gold" style="font-size:26px">3</span></div>
+          </div>
+        </section>
+
+        <!-- PILL TABS -->
+        <div class="tabs-wrap">
+          <div class="tabs-pill">
+            <button class="tab-pill active" onclick="switchTab('queue', this)">Intervention Queue</button>
+            <button class="tab-pill" onclick="switchTab('loyalty', this)">Loyalty Overview</button>
+          </div>
+        </div>
+
+        <!-- ============ TAB: INTERVENTION QUEUE ============ -->
+        <div id="tab-queue" class="stack" style="gap:28px">
+
+          <!-- LACEY ACTIVITY STRIP -->
+          <section class="rise al-strip">
+            <div class="al-head">
+              <span class="al-label">Lacey · relationship actions today</span>
+              <span class="al-link">View full log &rarr;</span>
+            </div>
+            <div class="al-row"><span class="al-mark ok">&check;</span><span class="al-text">Sent outreach to <strong>Idris Whitfield</strong> &middot; 202 days lapsed &middot; Manolo loyalist &middot; opened 9:31 AM</span></div>
+            <div class="al-row"><span class="al-mark ok">&check;</span><span class="al-text">Drafted personal invite for <strong>Dashiell Sato</strong> in your voice &middot; referencing Edward Green &middot; sends 10am pending your review</span></div>
+            <div class="al-row"><span class="al-mark ok">&check;</span><span class="al-text">Drafted note for <strong>Emerson Featherstone</strong> &middot; newly engaged &middot; groom shoes angle &middot; ready to review</span></div>
+            <div class="al-row"><span class="al-mark warn">&#9888;</span><span class="al-text"><strong>Jasper Adebayo</strong> &middot; 216 days lapsed &middot; Platinum tier &middot; needs your voice, not mine <span class="al-cta">[Draft yourself]</span></span></div>
+            <div class="al-row"><span class="al-mark warn">&#9888;</span><span class="al-text"><strong>Camille Beaumont</strong> &middot; 225 days &middot; recently relocated &middot; personal outreach required <span class="al-cta">[Draft yourself]</span></span></div>
+          </section>
+
+          <!-- INTERVENTION QUEUE -->
+          <section class="rise">
+            <div class="spread" style="margin-bottom:18px; padding-bottom:12px; border-bottom:1px solid var(--line)">
+              <div class="row gap3">
+                <span class="bdot" style="background:var(--red); width:8px; height:8px"></span>
+                <span class="label" style="letter-spacing:.18em">Intervention Queue</span>
+                <span class="badge badge-error"><span class="dot"></span>5 urgent</span>
+                <span class="badge badge-success"><span class="dot"></span>3 drafts ready</span>
+              </div>
+              <button class="btn btn-tertiary btn-sm">Sort by priority<span class="ic ic-sm" data-ic="tune"></span></button>
+            </div>
+
+            <div class="stack gap4">
+
+              <!-- Dashiell Sato — draft ready -->
+              <article class="vip card card-hover draft-ready">
+                <div class="vip-main">
+                  <div class="vip-id"><span class="display-sm">Dashiell Sato</span><span class="badge badge-error vip-tag"><span class="dot"></span>Urgent</span><span class="badge badge-gold vip-tag" style="margin-left:6px">Platinum</span><span class="badge badge-success vip-tag" style="margin-left:6px">Draft ready</span></div>
+                  <span class="text-sm t-2" style="display:block; margin-bottom:10px">Edward Green &middot; Size 43 &middot; Flagship &middot; C1011</span>
+                  <p class="vip-note">&ldquo;Bridal styling &mdash; wedding in September. Wants something timeless but not boring.&rdquo;</p>
+                  <span class="note-attr"><span class="ic ic-sm" data-ic="person"></span>Theo Park &middot; Flagship &nbsp;&middot;&nbsp; Oct 26, 2025</span>
+                  <span class="draft-note">&check; Lacey drafted in your voice &middot; sends 10am</span>
+                </div>
+                <div class="vip-meta">
+                  <div class="stack gap1"><span class="label-sm t-2">Lifetime</span><span class="stat" style="font-size:20px">$8,520</span></div>
+                  <div class="stack gap1"><span class="label-sm t-2">Last seen</span><span class="text-md fw6 t-red">218 days</span></div>
+                  <div class="stack gap2" style="min-width:120px"><span class="label-sm t-2">Health</span><div class="bar"><i class="red" style="width:10%"></i></div></div>
+                </div>
+                <button class="btn btn-primary btn-sm" style="align-self:center; white-space:nowrap" onclick="vipToast('Opening Dashiell&#39;s draft for review…')">Review + Send</button>
+              </article>
+
+              <!-- Emerson Featherstone — draft ready -->
+              <article class="vip card card-hover draft-ready">
+                <div class="vip-main">
+                  <div class="vip-id"><span class="display-sm">Emerson Featherstone</span><span class="badge badge-error vip-tag"><span class="dot"></span>Urgent</span><span class="badge badge-gray vip-tag" style="margin-left:6px">Silver</span><span class="badge badge-success vip-tag" style="margin-left:6px">Draft ready</span></div>
+                  <span class="text-sm t-2" style="display:block; margin-bottom:10px">Crockett &amp; Jones &middot; Loro Piana &middot; Size 43 &middot; Flagship &middot; C1002</span>
+                  <p class="vip-note">&ldquo;Newly engaged. May come back for groom shoes. Partner is also a size 43.&rdquo;</p>
+                  <span class="note-attr"><span class="ic ic-sm" data-ic="person"></span>Camille Okafor &middot; Flagship &nbsp;&middot;&nbsp; Oct 15, 2025</span>
+                  <span class="draft-note">&check; Lacey drafted &middot; groom shoes angle</span>
+                </div>
+                <div class="vip-meta">
+                  <div class="stack gap1"><span class="label-sm t-2">Lifetime</span><span class="stat" style="font-size:20px">$7,533</span></div>
+                  <div class="stack gap1"><span class="label-sm t-2">Last seen</span><span class="text-md fw6 t-red">229 days</span></div>
+                  <div class="stack gap2" style="min-width:120px"><span class="label-sm t-2">Health</span><div class="bar"><i class="red" style="width:8%"></i></div></div>
+                </div>
+                <button class="btn btn-primary btn-sm" style="align-self:center; white-space:nowrap" onclick="vipToast('Opening Emerson&#39;s draft for review…')">Review + Send</button>
+              </article>
+
+              <!-- Jasper Adebayo — Platinum, your voice -->
+              <article class="vip card card-hover platinum">
+                <div class="vip-main">
+                  <div class="vip-id"><span class="display-sm">Jasper Adebayo</span><span class="badge badge-error vip-tag"><span class="dot"></span>Urgent</span><span class="badge badge-gold vip-tag" style="margin-left:6px">Platinum</span></div>
+                  <span class="text-sm t-2" style="display:block; margin-bottom:10px">Bottega Veneta &middot; Saint Laurent &middot; Size 42 &middot; Flagship &middot; C1004</span>
+                  <p class="vip-note">&ldquo;Frustrated with Riverside service &mdash; send to Flagship next time. Needs personal attention.&rdquo;</p>
+                  <span class="note-attr"><span class="ic ic-sm" data-ic="person"></span>Theo Park &middot; Flagship &nbsp;&middot;&nbsp; Nov 2, 2025</span>
+                  <span class="voice-note">Platinum tier &middot; your voice only</span>
+                </div>
+                <div class="vip-meta">
+                  <div class="stack gap1"><span class="label-sm t-2">Lifetime</span><span class="stat" style="font-size:20px">$10,586</span></div>
+                  <div class="stack gap1"><span class="label-sm t-2">Last seen</span><span class="text-md fw6 t-red">216 days</span></div>
+                  <div class="stack gap2" style="min-width:120px"><span class="label-sm t-2">Health</span><div class="bar"><i class="red" style="width:12%"></i></div></div>
+                </div>
+                <a class="btn btn-secondary btn-sm" style="align-self:center; white-space:nowrap" href="client-profile.html">Draft Outreach</a>
+              </article>
+
+              <!-- Annika Adebayo — at risk -->
+              <article class="vip card card-hover">
+                <div class="vip-main">
+                  <div class="vip-id"><span class="display-sm">Annika Adebayo</span><span class="badge badge-amber vip-tag"><span class="dot"></span>At Risk</span><span class="badge badge-gray vip-tag" style="margin-left:6px">Silver</span></div>
+                  <span class="text-sm t-2" style="display:block; margin-bottom:10px">Manolo Blahnik &middot; Size 38 &middot; Highland Park &middot; C1016</span>
+                  <p class="vip-note">&ldquo;Style icon energy. References Phoebe Philo-era C&eacute;line constantly. Lean into minimalist directions.&rdquo;</p>
+                  <span class="note-attr"><span class="ic ic-sm" data-ic="person"></span>Rafael Castellanos &middot; Highland Park &nbsp;&middot;&nbsp; Oct 25, 2025</span>
+                </div>
+                <div class="vip-meta">
+                  <div class="stack gap1"><span class="label-sm t-2">Lifetime</span><span class="stat" style="font-size:20px">$5,742</span></div>
+                  <div class="stack gap1"><span class="label-sm t-2">Last seen</span><span class="text-md fw6 t-amber">221 days</span></div>
+                  <div class="stack gap2" style="min-width:120px"><span class="label-sm t-2">Health</span><div class="bar"><i class="amber" style="width:30%"></i></div></div>
+                </div>
+                <a class="btn btn-secondary btn-sm" style="align-self:center; white-space:nowrap" href="client-profile.html">Draft Outreach</a>
+              </article>
+
+            </div>
+          </section>
+
+        </div>
+
+        <!-- ============ TAB: LOYALTY OVERVIEW ============ -->
+        <div id="tab-loyalty" class="stack" style="gap:40px; display:none">
+
+          <section class="rise" style="padding-top:4px">
+            <h2 class="display-md" style="margin-bottom:10px">Loyalty Overview</h2>
+            <p class="text-lg t-2" style="max-width:580px">Programme health across 200 enrolled clients &mdash; tier distribution, birthday pipeline, top referrers, and NPS champions.</p>
+          </section>
+
+          <!-- TIER DISTRIBUTION -->
+          <section class="rise grid" style="grid-template-columns:1.2fr 1fr; gap:20px">
+            <div class="card card-pad stack" style="gap:20px; padding:26px 28px">
+              <span class="label-sm t-2">Tier Distribution &middot; 200 Clients</span>
+              <div class="stack gap3">
+                <div class="tier-row"><div class="tier-bar" style="background:var(--charcoal); width:21%"></div><span class="label-sm" style="width:68px; color:var(--ink)">Platinum</span><span class="text-sm fw6" style="width:32px">42</span><span class="text-xs t-3">21%</span></div>
+                <div class="tier-row"><div class="tier-bar" style="background:var(--gold); width:28%"></div><span class="label-sm" style="width:68px">Gold</span><span class="text-sm fw6" style="width:32px">56</span><span class="text-xs t-3">28%</span></div>
+                <div class="tier-row"><div class="tier-bar" style="background:var(--well-2); width:34%"></div><span class="label-sm" style="width:68px">Silver</span><span class="text-sm fw6" style="width:32px">68</span><span class="text-xs t-3">34%</span></div>
+                <div class="tier-row"><div class="tier-bar" style="background:var(--line-2); width:17%"></div><span class="label-sm" style="width:68px">Bronze</span><span class="text-sm fw6" style="width:32px">34</span><span class="text-xs t-3">17%</span></div>
+              </div>
+              <div class="divider"></div>
+              <div class="row" style="gap:32px">
+                <div class="stack gap1"><span class="label-sm t-2">At Risk (any tier)</span><span class="stat" style="font-size:24px; color:var(--red)">14</span></div>
+                <div class="stack gap1"><span class="label-sm t-2">Points in circulation</span><span class="stat" style="font-size:24px">284k</span></div>
+              </div>
+            </div>
+            <div class="stack gap4">
+              <div class="card card-pad stack" style="gap:14px; padding:20px">
+                <div class="row gap2"><span class="ic t-gold" data-ic="star"></span><span class="label-sm t-2">Birthdays this month &middot; June</span></div>
+                <div class="stack gap2">
+                  <div class="bday-row">
+                    <span class="avatar avatar-sm">CJ</span>
+                    <div class="stack gap1" style="flex:1"><span class="text-sm fw6">Caspian Jefferson</span><span class="text-xs t-2">Gold &middot; $5,009 lifetime &middot; Edward Green</span></div>
+                    <button class="btn btn-gold btn-sm" style="white-space:nowrap; font-size:11px; padding:5px 10px">Send gift</button>
+                  </div>
+                  <div class="bday-row">
+                    <span class="avatar avatar-sm">SL</span>
+                    <div class="stack gap1" style="flex:1"><span class="text-sm fw6">Sebasti&aacute;n Larsson</span><span class="text-xs t-2">Platinum &middot; $8,461 lifetime &middot; Bottega Veneta</span></div>
+                    <button class="btn btn-gold btn-sm" style="white-space:nowrap; font-size:11px; padding:5px 10px">Send gift</button>
+                  </div>
+                </div>
+              </div>
+              <div class="card card-pad stack" style="gap:14px; padding:20px">
+                <div class="row gap2"><span class="ic t-green" data-ic="target"></span><span class="label-sm t-2">NPS Champions</span></div>
+                <div class="stack gap2">
+                  <div class="bday-row"><span class="avatar avatar-sm">IT</span><div class="stack gap1" style="flex:1"><span class="text-sm fw6">Imogen Tanaka</span><span class="text-xs t-2">Silver &middot; Flagship</span></div><span class="stat t-green" style="font-size:22px">10</span></div>
+                  <div class="bday-row"><span class="avatar avatar-sm">TJ</span><div class="stack gap1" style="flex:1"><span class="text-sm fw6">Theodore Jefferson</span><span class="text-xs t-2">Silver &middot; Riverside</span></div><span class="stat t-green" style="font-size:22px">9</span></div>
+                  <div class="bday-row"><span class="avatar avatar-sm">LH</span><div class="stack gap1" style="flex:1"><span class="text-sm fw6">Lin Harrington</span><span class="text-xs t-2">Gold &middot; Flagship</span></div><span class="stat t-green" style="font-size:22px">8</span></div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- TOP REFERRERS -->
+          <section class="rise">
+            <div class="spread" style="margin-bottom:16px; padding-bottom:12px; border-bottom:1px solid var(--line)">
+              <div class="row gap3"><span class="ic t-gold" data-ic="groups"></span><span class="label" style="letter-spacing:.18em">Top Referrers</span></div>
+              <span class="text-sm t-3">YTD referral revenue</span>
+            </div>
+            <div class="grid" style="grid-template-columns:repeat(4,1fr); gap:14px">
+              <a class="card card-hover card-pad stack" style="gap:8px; padding:18px; text-decoration:none" href="client-profile.html">
+                <span class="avatar avatar-md">RA</span>
+                <span class="text-md fw6" style="margin-top:4px">Rafael Anand</span>
+                <span class="text-xs t-2">Gold &middot; Flagship</span>
+                <div class="row gap3" style="margin-top:6px"><span class="stat" style="font-size:22px">$3,554</span><span class="badge badge-gray">2 refs</span></div>
+              </a>
+              <a class="card card-hover card-pad stack" style="gap:8px; padding:18px; text-decoration:none" href="client-profile.html">
+                <span class="avatar avatar-md">YC</span>
+                <span class="text-md fw6" style="margin-top:4px">Yuki Castellanos</span>
+                <span class="text-xs t-2">Silver &middot; Flagship</span>
+                <div class="row gap3" style="margin-top:6px"><span class="stat" style="font-size:22px">$2,638</span><span class="badge badge-gray">2 refs</span></div>
+              </a>
+              <a class="card card-hover card-pad stack" style="gap:8px; padding:18px; text-decoration:none" href="client-profile.html">
+                <span class="avatar avatar-md">DL</span>
+                <span class="text-md fw6" style="margin-top:4px">Dashiell Lindqvist</span>
+                <span class="text-xs t-2">Gold &middot; Highland Park</span>
+                <div class="row gap3" style="margin-top:6px"><span class="stat" style="font-size:22px">$2,610</span><span class="badge badge-gray">2 refs</span></div>
+              </a>
+              <a class="card card-hover card-pad stack" style="gap:8px; padding:18px; text-decoration:none" href="client-profile.html">
+                <span class="avatar avatar-md">CW</span>
+                <span class="text-md fw6" style="margin-top:4px">Cordelia Whitfield</span>
+                <span class="text-xs t-2">Platinum &middot; Highland Park</span>
+                <div class="row gap3" style="margin-top:6px"><span class="stat" style="font-size:22px">$1,257</span><span class="badge badge-gold">3 refs</span></div>
+              </a>
+            </div>
+          </section>
+
+          <!-- AT RISK LOYALTY -->
+          <section class="rise">
+            <div class="spread" style="margin-bottom:16px; padding-bottom:12px; border-bottom:1px solid var(--line)">
+              <div class="row gap3"><span class="ic t-red" data-ic="warning"></span><span class="label" style="letter-spacing:.18em">At-Risk Loyalty Members</span></div>
+              <span class="text-sm t-3">Tier churn risk &middot; 14 clients</span>
+            </div>
+            <table class="tbl">
+              <thead><tr><th>Client</th><th>Tier</th><th>Points</th><th>Tier Progress</th><th>Status</th><th>Last Seen</th></tr></thead>
+              <tbody>
+                <tr><td><div class="row gap3"><span class="avatar avatar-sm">EF</span><div class="stack"><span class="fw6 text-sm">Emerson Featherstone</span><span class="text-xs t-2">Flagship</span></div></div></td><td><span class="badge badge-gray">Silver</span></td><td class="num mono-num">3,200</td><td><div class="bar" style="width:120px"><i style="width:100%"></i></div></td><td><span class="badge badge-error"><span class="dot"></span>At risk</span></td><td class="num t-red">231d</td></tr>
+                <tr><td><div class="row gap3"><span class="avatar avatar-sm">DS</span><div class="stack"><span class="fw6 text-sm">Dashiell Sato</span><span class="text-xs t-2">Flagship</span></div></div></td><td><span class="badge badge-gold">Platinum</span></td><td class="num mono-num">2,854</td><td><div class="bar" style="width:120px"><i style="width:100%"></i></div></td><td><span class="badge badge-error"><span class="dot"></span>At risk</span></td><td class="num t-red">220d</td></tr>
+                <tr><td><div class="row gap3"><span class="avatar avatar-sm">AA</span><div class="stack"><span class="fw6 text-sm">Annika Adebayo</span><span class="text-xs t-2">Highland Park</span></div></div></td><td><span class="badge badge-gray">Silver</span></td><td class="num mono-num">2,576</td><td><div class="bar" style="width:120px"><i style="width:100%"></i></div></td><td><span class="badge badge-error"><span class="dot"></span>At risk</span></td><td class="num t-red">221d</td></tr>
+                <tr><td><div class="row gap3"><span class="avatar avatar-sm">GH</span><div class="stack"><span class="fw6 text-sm">Genevieve Hartwell</span><span class="text-xs t-2">Riverside</span></div></div></td><td><span class="badge badge-gray">Silver</span></td><td class="num mono-num">2,171</td><td><div class="bar" style="width:120px"><i style="width:100%"></i></div></td><td><span class="badge badge-error"><span class="dot"></span>At risk</span></td><td class="num t-amber">154d</td></tr>
+                <tr><td><div class="row gap3"><span class="avatar avatar-sm">SL</span><div class="stack"><span class="fw6 text-sm">Sebasti&aacute;n Larsson</span><span class="text-xs t-2">Highland Park</span></div></div></td><td><span class="badge badge-gold">Platinum</span></td><td class="num mono-num">2,645</td><td><div class="bar" style="width:120px"><i style="width:100%"></i></div></td><td><span class="badge badge-error"><span class="dot"></span>At risk</span></td><td class="num t-amber">109d</td></tr>
+              </tbody>
+            </table>
+          </section>
+
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- LACEY PANEL (assistive) -->
+  <aside class="lacey">
+    <div class="lc-head">
+      <div class="lc-avatar">L</div>
+      <span class="lc-name">Lacey AI</span>
+      <span class="lc-ctx">Portfolio · today</span>
+    </div>
+    <div class="lc-scroll">
+
+      <div class="lc-concierge">
+        <span class="lc-concierge-label">Concierge Recommendation</span>
+        <p>"<strong>Dashiell's wedding</strong> is in 90 days. Edward Green offers a bespoke bridal shoe service &mdash; lead time is 8 weeks. This is a closing window."</p>
+        <button class="lc-concierge-btn" onclick="vipToast('Generating the bridal invite…')">Generate Invite &rarr;</button>
+      </div>
+
+      <div class="lc-bubble">"I handled <strong>3 drafts</strong> this morning &mdash; Dashiell, Emerson, and Idris. Held <strong>Jasper and Camille</strong> &mdash; both Platinum, both need your voice. Want me to walk you through the two drafts before they send?"</div>
+
+      <div class="chips-label-x">Explore with Lacey</div>
+      <div class="lc-chips">
+        <button class="lc-chip" onclick="vipToast('Walking you through Dashiell and Emerson…')"><span>Walk me through the drafts</span><span class="ar">&rarr;</span></button>
+        <button class="lc-chip" onclick="vipToast('Let&#39;s write Jasper&#39;s note in your voice…')"><span>Help me write Jasper's note</span><span class="ar">&rarr;</span></button>
+        <button class="lc-chip" onclick="vipToast('Pulling everyone at risk this week…')"><span>Who else is at risk this week?</span><span class="ar">&rarr;</span></button>
+        <button class="lc-chip" onclick="switchTab('loyalty', document.querySelectorAll('.tab-pill')[1])"><span>Show loyalty overview</span><span class="ar">&rarr;</span></button>
+      </div>
+
+      <div class="lc-divider"></div>
+
+      <div class="lc-gold">"<strong>Emerson Featherstone's</strong> tier anniversary is in 18 days &mdash; he's at 100% Silver. A targeted offer could nudge him to Gold before it resets."</div>
+      <div class="lc-chips">
+        <button class="lc-chip" onclick="vipToast('Creating the tier-upgrade offer…')"><span>Create the offer</span><span class="ar">&rarr;</span></button>
+        <button class="lc-chip" onclick="location.href='client-profile.html'"><span>Show me his full profile</span><span class="ar">&rarr;</span></button>
+      </div>
+
+    </div>
+    <div class="lc-foot">
+      <div class="lc-search">
+        <input type="text" class="lc-input" placeholder="Ask Lacey about your portfolio&hellip;"/>
+        <button class="lc-send">&rarr;</button>
+      </div>
+      <p class="lc-rules"><em>Working from 8 rules you've set &middot; <a href="#">Review &rarr;</a></em></p>
+    </div>
+  </aside>
+</div>
+
+<div class="vip-toast" id="vipToast"></div>
+
+<style>
+  /* ---- Pill tabs ---- */
+  .tabs-wrap{ padding:12px 0 0; }
+  .tabs-pill{ display:inline-flex; gap:2px; background:var(--well); border-radius:var(--r-full); padding:3px; margin-bottom:22px; }
+  .tab-pill{ font-family:var(--sans); font-size:12px; font-weight:600; letter-spacing:.02em; color:var(--ink-2); background:transparent; border:none; padding:8px 18px; border-radius:var(--r-full); cursor:pointer; white-space:nowrap; transition:background .14s, color .14s; }
+  .tab-pill:hover{ color:var(--ink); }
+  .tab-pill.active{ background:var(--charcoal); color:var(--on-charcoal); }
+
+  /* canvas-inner side padding (shared) */
+  .canvas-inner{ padding:40px 36px 64px; }
+  #tab-queue, #tab-loyalty{ padding:0; }
+
+  /* ---- Lacey activity strip ---- */
+  .al-strip{ background:var(--charcoal); border-radius:var(--r-card); padding:16px 20px; }
+  .al-head{ display:flex; align-items:center; justify-content:space-between; margin-bottom:12px; }
+  .al-label{ font-size:10px; font-weight:600; text-transform:uppercase; letter-spacing:.1em; color:var(--on-charcoal-2); }
+  .al-link{ font-size:11px; font-weight:600; color:var(--gold); cursor:pointer; }
+  .al-row{ display:flex; gap:10px; align-items:baseline; margin-bottom:8px; font-size:13px; line-height:1.5; }
+  .al-row:last-child{ margin-bottom:0; }
+  .al-mark{ flex-shrink:0; width:14px; font-size:13px; font-weight:700; text-align:center; }
+  .al-mark.ok{ color:var(--gold); }
+  .al-mark.warn{ color:var(--on-charcoal); }
+  .al-text{ color:var(--on-charcoal); font-style:italic; }
+  .al-text strong{ font-style:normal; color:var(--gold); font-weight:500; }
+  .al-cta{ color:var(--gold); font-style:normal; font-weight:600; cursor:pointer; }
+
+  /* ---- Client cards ---- */
+  .vip{ display:flex; align-items:stretch; gap:28px; padding:22px 26px; }
+  .vip.draft-ready{ border-left:2.5px solid var(--gold); }
+  .vip.platinum{ border-left:2.5px solid var(--charcoal); }
+  .vip-main{ flex:1; min-width:0; }
+  .vip-id{ margin-bottom:8px; }
+  .vip-id .display-sm{ display:inline; vertical-align:middle; line-height:1.15; }
+  .vip-id .vip-tag{ display:inline-flex; vertical-align:middle; margin-left:10px; }
+  .vip-note{ font-size:13.5px; font-style:italic; color:var(--ink-2); line-height:1.6; margin:0 0 6px; max-width:440px; }
+  .note-attr{ display:inline-flex; align-items:center; gap:5px; font-size:11px; color:var(--ink-3); font-weight:500; }
+  .note-attr .ic svg{ width:12px; height:12px; }
+  .draft-note{ display:block; font-size:11.5px; color:var(--green); font-style:italic; font-weight:500; margin-top:8px; }
+  .voice-note{ display:block; font-size:11.5px; color:var(--red); font-style:italic; font-weight:500; margin-top:8px; }
+  .vip-meta{ display:flex; gap:30px; align-items:flex-start; padding:2px 0; flex-shrink:0; }
+  .vip-meta .label-sm, .vip-meta .stat, .vip-meta .text-md{ white-space:nowrap; }
+
+  /* ---- Loyalty tab ---- */
+  .tier-row{ display:flex; align-items:center; gap:10px; height:26px; }
+  .tier-bar{ height:10px; border-radius:99px; flex-shrink:0; }
+  .bday-row{ display:flex; align-items:center; gap:12px; padding:8px 0; border-bottom:1px solid var(--line-3); }
+  .bday-row:last-child{ border-bottom:none; }
+
+  /* ---- Assistive Lacey panel ---- */
+  .lc-head{ display:flex; align-items:center; gap:10px; padding:18px 20px; border-bottom:0.5px solid var(--line-2); flex-shrink:0; background:var(--card-2); }
+  .lc-avatar{ width:30px; height:30px; border-radius:50%; background:var(--gold); color:var(--ink); font-size:11px; font-weight:700; display:flex; align-items:center; justify-content:center; flex-shrink:0; letter-spacing:.02em; }
+  .lc-name{ font-size:11px; font-weight:600; letter-spacing:.1em; text-transform:uppercase; color:var(--ink); }
+  .lc-ctx{ margin-left:auto; font-size:10px; color:var(--ink-3); font-style:italic; }
+  .lc-scroll{ flex:1; overflow-y:auto; padding:18px 18px; display:flex; flex-direction:column; gap:0; }
+  .lc-concierge{ background:var(--charcoal); border-radius:var(--r-card); padding:14px 15px; margin-bottom:14px; }
+  .lc-concierge-label{ font-size:9.5px; font-weight:600; text-transform:uppercase; letter-spacing:.1em; color:var(--on-charcoal-2); display:block; margin-bottom:8px; }
+  .lc-concierge p{ font-size:12px; color:var(--on-charcoal); line-height:1.6; font-style:italic; margin:0 0 12px; }
+  .lc-concierge p strong{ font-style:normal; color:var(--gold); font-weight:500; }
+  .lc-concierge-btn{ width:100%; background:var(--gold); color:var(--charcoal); border:none; border-radius:var(--r-full); padding:9px; font-family:var(--sans); font-size:11.5px; font-weight:600; cursor:pointer; transition:filter .12s; }
+  .lc-concierge-btn:hover{ filter:brightness(.94); }
+  .lc-bubble{ background:var(--charcoal); border-radius:3px 14px 14px 14px; padding:13px 15px; margin-bottom:16px; font-size:12.5px; line-height:1.65; color:var(--on-charcoal); font-style:italic; }
+  .lc-bubble strong{ font-style:normal; color:var(--gold); font-weight:500; }
+  .chips-label-x{ font-size:10px; font-weight:600; text-transform:uppercase; letter-spacing:.1em; color:var(--ink-3); margin-bottom:10px; }
+  .lc-chips{ display:flex; flex-direction:column; gap:8px; }
+  .lc-chip{ background:var(--card); border:0.5px solid var(--line-2); border-radius:20px; padding:10px 14px; font-family:var(--sans); font-size:12px; font-style:italic; color:var(--ink); cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:10px; text-align:left; transition:background .14s, border-color .14s; }
+  .lc-chip:hover{ background:var(--well); border-color:var(--gold); }
+  .lc-chip .ar{ font-style:normal; color:var(--gold-ink); font-weight:600; }
+  .lc-divider{ height:0.5px; background:var(--line-2); margin:16px 0; }
+  .lc-gold{ background:var(--card); border:0.5px solid var(--line-2); border-left:2.5px solid var(--gold); border-radius:0 8px 8px 0; padding:11px 13px; font-size:12px; color:var(--ink); line-height:1.55; font-style:italic; margin-bottom:10px; }
+  .lc-gold strong{ font-style:normal; font-weight:600; }
+  .lc-foot{ padding:14px 18px 18px; border-top:1px solid var(--line); background:var(--card-2); flex-shrink:0; }
+  .lc-search{ display:flex; align-items:center; gap:8px; background:var(--card); border:1px solid var(--line-2); border-radius:8px; padding:8px 8px 8px 14px; margin-bottom:10px; }
+  .lc-input{ flex:1; border:none; background:transparent; font-family:var(--sans); font-size:12.5px; color:var(--ink); outline:none; }
+  .lc-input::placeholder{ color:var(--ink-3); }
+  .lc-send{ width:28px; height:28px; border-radius:6px; background:var(--gold); color:var(--ink); border:none; font-size:14px; font-weight:700; display:flex; align-items:center; justify-content:center; cursor:pointer; flex-shrink:0; }
+  .lc-send:hover{ filter:brightness(.92); }
+  .lc-rules{ font-size:10.5px; color:var(--ink-2); line-height:1.5; margin:0; font-style:italic; }
+  .lc-rules a{ color:var(--gold-ink); font-style:normal; cursor:pointer; }
+
+  /* ---- Toast ---- */
+  .vip-toast{ position:fixed; left:50%; bottom:28px; transform:translate(-50%,12px); background:var(--charcoal); color:var(--on-charcoal); font-size:12px; font-style:italic; padding:11px 16px; border-radius:10px; opacity:0; pointer-events:none; transition:opacity .25s, transform .25s; z-index:300; box-shadow:var(--sh-lg); }
+  .vip-toast.show{ opacity:1; transform:translate(-50%,0); }
+</style>
+
+<script src="shell.js"></script>
+<script>
+  function switchTab(tab, btn) {
+    document.querySelectorAll('.tab-pill').forEach(function(b){ b.classList.remove('active'); });
+    if (btn) btn.classList.add('active');
+    document.getElementById('tab-queue').style.display   = tab === 'queue'   ? '' : 'none';
+    document.getElementById('tab-loyalty').style.display = tab === 'loyalty' ? '' : 'none';
+    document.getElementById('tabLabel').textContent = tab === 'queue' ? 'Intervention Queue' : 'Loyalty Overview';
+    var c = document.querySelector('.canvas'); if (c) c.scrollTop = 0;
+  }
+
+  var vipToastEl, vipToastT;
+  function vipToast(msg){ vipToastEl = vipToastEl || document.getElementById('vipToast'); if(!vipToastEl) return; vipToastEl.textContent = msg; vipToastEl.classList.add('show'); clearTimeout(vipToastT); vipToastT = setTimeout(function(){ vipToastEl.classList.remove('show'); }, 2400); }
+
+  LL.init({
+    active: 'vip',
+    title: 'VIP Clients',
+    brand: { mark: 'LAST + LACE', sub: 'Boutique Operations' },
+    badges: { hub: { value: 3, alert: true }, inventory: 12, vip: 5, staff: 2 },
+    lacey: { sub: 'Intelligence', placeholder: 'Ask Lacey about your portfolio\u2026' }
+  });
+</script>
+</body>
+</html>

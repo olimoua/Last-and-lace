@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Inventory · Last + Lace</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link rel="stylesheet" href="app.css"/>
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar" data-ll-nav></aside>
+
+  <main class="main" data-screen-label="Inventory Rebalancer">
+    <header class="topbar">
+      <div class="breadcrumb">
+        <span class="crumb">Inventory</span><span class="sep">/</span>
+        <span class="crumb current">Rebalancer &amp; Reorder</span>
+      </div>
+      <div class="row gap2">
+        <button class="iconbtn"><span class="ic" data-ic="search"></span></button>
+        <button class="iconbtn"><span class="ic" data-ic="bell"></span></button>
+        <button class="btn btn-primary btn-sm"><span class="ic" data-ic="add"></span>New Shipment</button>
+      </div>
+    </header>
+
+    <div class="canvas">
+      <div class="canvas-inner stack" style="gap:36px">
+
+        <!-- HERO -->
+        <section class="rise">
+          <h1 class="display-lg" style="margin-bottom:10px">Inventory Directory</h1>
+          <p class="text-lg t-2" style="max-width:560px; margin:0 0 24px">Centralized archival management and AI-driven rebalancing across all three ateliers.</p>
+          <div class="row" style="gap:36px">
+            <div class="stack" style="gap:4px"><span class="label-sm t-2">Total Valuation</span><span class="stat" style="font-size:26px">$1,248,400</span></div>
+            <div class="divider" style="width:1px; height:42px; align-self:center"></div>
+            <div class="stack" style="gap:4px"><span class="label-sm t-2">Active SKUs</span><span class="stat" style="font-size:26px">156</span></div>
+            <div class="divider" style="width:1px; height:42px; align-self:center"></div>
+            <div class="stack" style="gap:4px"><span class="label-sm t-2">Stock Health</span><span class="row gap2"><span class="stat" style="font-size:26px">92%</span><span class="badge badge-success"><span class="dot"></span>+2.4%</span></span></div>
+          </div>
+        </section>
+
+        <!-- TAB NAV -->
+        <div class="rise"><div class="inv-tabs">
+          <button class="inv-tab active" data-tab="rebalancer" onclick="invTab('rebalancer')">Rebalancer &amp; Reorder</button>
+          <button class="inv-tab" data-tab="stock" onclick="invTab('stock')">Current Stock</button>
+          <button class="inv-tab" data-tab="archive" onclick="invTab('archive')">Archive</button>
+        </div></div>
+
+        <!-- TAB PANEL: REBALANCER & REORDER -->
+        <div class="inv-panel on" data-panel="rebalancer">
+          <div class="stack" style="gap:28px">
+
+        <!-- LACEY ACTIVITY STRIP -->
+        <section class="rise inv-strip">
+          <div class="inv-strip-head">
+            <span class="inv-strip-label">Lacey · inventory actions overnight</span>
+            <span class="inv-strip-link">View full log →</span>
+          </div>
+          <div class="inv-srow"><span class="inv-smark ok">✓</span><span class="inv-stext">Transferred <strong>2 units Margiela Replica Low size 42</strong> · Highland Park → Flagship · arriving June 5</span></div>
+          <div class="inv-srow"><span class="inv-smark ok">✓</span><span class="inv-stext">Placed <strong>Common Projects Achilles Low reorder</strong> · 6 units · $1,146 · ETA June 24</span></div>
+          <div class="inv-srow"><span class="inv-smark ok">✓</span><span class="inv-stext">Flagged <strong>3 stale SKUs</strong> at Riverside for markdown review · Crockett &amp; Jones + Common Projects</span></div>
+          <div class="inv-srow"><span class="inv-smark warn">⚠</span><span class="inv-stext"><strong>Margiela Replica Low reorder $2,240 held</strong> — exceeds your $2K limit <span class="inv-slink">[Review]</span></span></div>
+          <div class="inv-srow"><span class="inv-smark warn">⚠</span><span class="inv-stext"><strong>Edward Green FW26</strong> still 14 days late · emergency transfer from Highland Park recommended <span class="inv-slink">[Act]</span></span></div>
+        </section>
+
+        <!-- TRANSFERS -->
+        <section class="rise">
+          <div class="inv-sec-head">
+            <div class="inv-sec-title">
+              <span class="ic t-gold" data-ic="truck"></span>
+              <span class="display-xs">Transfers</span>
+              <span class="sbadge done">3 completed overnight</span>
+              <span class="sbadge pending">1 needs approval</span>
+            </div>
+            <span class="inv-cta">AI pre-filled · review before approving</span>
+          </div>
+
+          <div class="trow done">
+            <span class="tthumb">CP</span>
+            <div class="tinfo"><div class="tname">Common Projects · Achilles Low</div><div class="tsku">Size 41 · LL-2024-FT-001</div></div>
+            <div class="tflow"><span class="from">Highland Park · 3</span><span class="arr">→</span><span class="to ok">Flagship</span></div>
+            <span class="tunits">2 units</span>
+            <span class="tstatus done">✓ Done · 3am</span>
+          </div>
+
+          <div class="trow done">
+            <span class="tthumb">MM</span>
+            <div class="tinfo"><div class="tname">Maison Margiela · Replica Low</div><div class="tsku">Size 44 · LL-2024-FT-014</div></div>
+            <div class="tflow"><span class="from">Riverside · 4</span><span class="arr">→</span><span class="to ok">Flagship</span></div>
+            <span class="tunits">1 unit</span>
+            <span class="tstatus done">✓ Done · 3am</span>
+          </div>
+
+          <div class="trow done">
+            <span class="tthumb">AQ</span>
+            <div class="tinfo"><div class="tname">Aquazzura · Bow Tie Pump</div><div class="tsku">Size 38 · LL-2024-FT-022</div></div>
+            <div class="tflow"><span class="from">Flagship · 6</span><span class="arr">→</span><span class="to ok">Riverside · low</span></div>
+            <span class="tunits">3 units</span>
+            <span class="tstatus done">✓ Done · 3am</span>
+          </div>
+
+          <div class="trow">
+            <span class="tthumb">EG</span>
+            <div class="tinfo"><div class="tname">Edward Green · Galway Boot</div><div class="tsku">Size 42 · emergency · supplier delayed</div></div>
+            <div class="tflow"><span class="from">Highland Park · 3</span><span class="arr">→</span><span class="to">Flagship · stocked out</span></div>
+            <span class="tunits">2 units</span>
+            <button class="btn btn-primary btn-sm" onclick="invToast('Emergency transfer approved · arriving tomorrow')">Approve</button>
+          </div>
+        </section>
+
+        <!-- REORDERS -->
+        <section class="rise">
+          <div class="inv-sec-head">
+            <div class="inv-sec-title">
+              <span class="ic t-gold" data-ic="payments"></span>
+              <span class="display-xs">Reorders</span>
+              <span class="sbadge done">1 placed by Lacey</span>
+              <span class="sbadge warn">1 held for you</span>
+            </div>
+            <span class="inv-cta gold">AI pre-filled · review before placing</span>
+          </div>
+          <div class="rgrid">
+            <div class="rcard">
+              <span class="rtag placed"><span class="d" style="background:#085041"></span>Placed by Lacey</span>
+              <div class="rname">Common Projects · Achilles Low</div>
+              <div class="rdetail">Sizes 41 + 43 · stocked out at Flagship · threshold hit</div>
+              <div class="rmeta">
+                <div><div class="ml">Units</div><div class="mv">6</div></div>
+                <div><div class="ml">Est. cost</div><div class="mv">$1,146</div></div>
+                <div><div class="ml">Supplier</div><div class="mv sm">CP USA</div></div>
+              </div>
+              <div class="placed-confirm">✓ Placed 9:42am · ETA June 24</div>
+            </div>
+            <div class="rcard held">
+              <span class="rtag held"><span class="d" style="background:#C4A882"></span>Held · needs you</span>
+              <div class="rname">Maison Margiela · Replica Low</div>
+              <div class="rdetail">5 sizes stocked out · demand rising · lead time 35 days</div>
+              <div class="rmeta">
+                <div><div class="ml">Units</div><div class="mv">4</div></div>
+                <div><div class="ml">Est. cost</div><div class="mv warn">$2,240</div></div>
+                <div><div class="ml">Supplier</div><div class="mv sm">Margiela</div></div>
+              </div>
+              <button class="btn btn-primary btn-block" onclick="invToast('Opening the Margiela reorder…')">Review &amp; Place Order</button>
+            </div>
+          </div>
+        </section>
+
+          </div>
+        </div><!-- /panel: rebalancer -->
+
+        <!-- TAB PANEL: CURRENT STOCK -->
+        <div class="inv-panel" data-panel="stock">
+          <div class="stack" style="gap:18px">
+            <div class="stack gap1">
+              <h2 class="display-xs">Current Stock</h2>
+              <p class="text-sm t-2">Live inventory across all 3 locations · 156 active SKUs</p>
+            </div>
+            <div class="stock-toolbar">
+              <div class="stock-search">
+                <span class="ic" data-ic="search"></span>
+                <input type="text" id="stockSearch" placeholder="Search by brand, model or SKU…" oninput="invFilter()"/>
+              </div>
+              <span class="stock-sort" onclick="invToast('Sorted by stock level.')">Sort: Stock level <span class="ic ic-sm" data-ic="arrowdown"></span></span>
+            </div>
+            <div class="loc-pills">
+              <button class="loc-pill active" data-loc="all" onclick="invLoc('all')">All Locations</button>
+              <button class="loc-pill" data-loc="fl" onclick="invLoc('fl')">Flagship</button>
+              <button class="loc-pill" data-loc="hp" onclick="invLoc('hp')">Highland Park</button>
+              <button class="loc-pill" data-loc="rs" onclick="invLoc('rs')">Riverside</button>
+            </div>
+            <div id="stockList">
+
+              <div class="stock-row" data-status="out" data-text="common projects achilles low 41 ll-2024-ft-001">
+                <span class="st-thumb">CP</span>
+                <div class="st-info"><div class="st-name">Common Projects · Achilles Low</div><div class="st-sku">Size 41 · LL-2024-FT-001</div></div>
+                <div class="st-locs">
+                  <div class="st-loc" data-loc="fl"><span class="ll">FL</span><span class="lv zero">0</span></div>
+                  <div class="st-loc" data-loc="hp"><span class="ll">HP</span><span class="lv">3</span></div>
+                  <div class="st-loc" data-loc="rs"><span class="ll">RS</span><span class="lv">2</span></div>
+                </div>
+                <span class="st-status st-out">Stocked Out · FL</span>
+              </div>
+
+              <div class="stock-row" data-status="out" data-text="common projects achilles low 43 ll-2024-ft-002">
+                <span class="st-thumb">CP</span>
+                <div class="st-info"><div class="st-name">Common Projects · Achilles Low</div><div class="st-sku">Size 43 · LL-2024-FT-002</div></div>
+                <div class="st-locs">
+                  <div class="st-loc" data-loc="fl"><span class="ll">FL</span><span class="lv zero">0</span></div>
+                  <div class="st-loc" data-loc="hp"><span class="ll">HP</span><span class="lv">2</span></div>
+                  <div class="st-loc" data-loc="rs"><span class="ll">RS</span><span class="lv low">1</span></div>
+                </div>
+                <span class="st-status st-out">Stocked Out · FL</span>
+              </div>
+
+              <div class="stock-row" data-status="low" data-text="maison margiela replica low 42 ll-2024-ft-014">
+                <span class="st-thumb">MM</span>
+                <div class="st-info"><div class="st-name">Maison Margiela · Replica Low</div><div class="st-sku">Size 42 · LL-2024-FT-014</div></div>
+                <div class="st-locs">
+                  <div class="st-loc" data-loc="fl"><span class="ll">FL</span><span class="lv low">1</span></div>
+                  <div class="st-loc" data-loc="hp"><span class="ll">HP</span><span class="lv">4</span></div>
+                  <div class="st-loc" data-loc="rs"><span class="ll">RS</span><span class="lv">2</span></div>
+                </div>
+                <span class="st-status st-low">Low · FL</span>
+              </div>
+
+              <div class="stock-row" data-status="low" data-text="edward green galway boot 42 ll-2024-ft-031">
+                <span class="st-thumb">EG</span>
+                <div class="st-info"><div class="st-name">Edward Green · Galway Boot</div><div class="st-sku">Size 42 · LL-2024-FT-031</div></div>
+                <div class="st-locs">
+                  <div class="st-loc" data-loc="fl"><span class="ll">FL</span><span class="lv">2</span></div>
+                  <div class="st-loc" data-loc="hp"><span class="ll">HP</span><span class="lv">3</span></div>
+                  <div class="st-loc" data-loc="rs"><span class="ll">RS</span><span class="lv zero">0</span></div>
+                </div>
+                <span class="st-status st-low">Low · FL</span>
+              </div>
+
+              <div class="stock-row" data-status="out" data-text="edward green galway boot 43 ll-2024-ft-032">
+                <span class="st-thumb">EG</span>
+                <div class="st-info"><div class="st-name">Edward Green · Galway Boot</div><div class="st-sku">Size 43 · LL-2024-FT-032</div></div>
+                <div class="st-locs">
+                  <div class="st-loc" data-loc="fl"><span class="ll">FL</span><span class="lv zero">0</span></div>
+                  <div class="st-loc" data-loc="hp"><span class="ll">HP</span><span class="lv">2</span></div>
+                  <div class="st-loc" data-loc="rs"><span class="ll">RS</span><span class="lv zero">0</span></div>
+                </div>
+                <span class="st-status st-out">Stocked Out</span>
+              </div>
+
+              <div class="stock-row" data-status="healthy" data-text="aquazzura bow tie pump 38 ll-2024-ft-022">
+                <span class="st-thumb">AQ</span>
+                <div class="st-info"><div class="st-name">Aquazzura · Bow Tie Pump</div><div class="st-sku">Size 38 · LL-2024-FT-022</div></div>
+                <div class="st-locs">
+                  <div class="st-loc" data-loc="fl"><span class="ll">FL</span><span class="lv">6</span></div>
+                  <div class="st-loc" data-loc="hp"><span class="ll">HP</span><span class="lv">2</span></div>
+                  <div class="st-loc" data-loc="rs"><span class="ll">RS</span><span class="lv low">1</span></div>
+                </div>
+                <span class="st-status st-healthy">Healthy</span>
+              </div>
+
+              <div class="stock-row" data-status="healthy" data-text="crockett jones connaught 43 ll-2024-ft-041">
+                <span class="st-thumb">CJ</span>
+                <div class="st-info"><div class="st-name">Crockett &amp; Jones · Connaught</div><div class="st-sku">Size 43 · LL-2024-FT-041</div></div>
+                <div class="st-locs">
+                  <div class="st-loc" data-loc="fl"><span class="ll">FL</span><span class="lv">3</span></div>
+                  <div class="st-loc" data-loc="hp"><span class="ll">HP</span><span class="lv low">1</span></div>
+                  <div class="st-loc" data-loc="rs"><span class="ll">RS</span><span class="lv">4</span></div>
+                </div>
+                <span class="st-status st-healthy">Healthy</span>
+              </div>
+
+              <div class="stock-row" data-status="healthy" data-text="saint laurent wyatt chelsea 40 ll-2024-ft-050">
+                <span class="st-thumb">SL</span>
+                <div class="st-info"><div class="st-name">Saint Laurent · Wyatt Chelsea</div><div class="st-sku">Size 40 · LL-2024-FT-050</div></div>
+                <div class="st-locs">
+                  <div class="st-loc" data-loc="fl"><span class="ll">FL</span><span class="lv">2</span></div>
+                  <div class="st-loc" data-loc="hp"><span class="ll">HP</span><span class="lv">3</span></div>
+                  <div class="st-loc" data-loc="rs"><span class="ll">RS</span><span class="lv">5</span></div>
+                </div>
+                <span class="st-status st-healthy">Healthy</span>
+              </div>
+
+            </div>
+          </div>
+        </div><!-- /panel: stock -->
+
+        <!-- TAB PANEL: ARCHIVE -->
+        <div class="inv-panel" data-panel="archive">
+
+        <!-- CURRENT STOCK TABLE -->
+        <section class="card rise" style="overflow:hidden">
+          <div class="spread card-pad" style="padding:20px 24px; border-bottom:1px solid var(--line)">
+            <span class="display-xs">Stock Archive</span>
+            <button class="btn btn-tertiary btn-sm">View full archive<span class="ic ic-sm" data-ic="chevron"></span></button>
+          </div>
+          <table class="tbl">
+            <thead><tr><th>Product</th><th>Category</th><th class="num">Units</th><th class="num">Unit Price</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr>
+                <td><div class="row gap3"><span class="thumb thumb-sm"></span><div class="stack"><span class="fw6 text-sm">Classic Lace Pump</span><span class="text-xs t-2">LL-2024-FT-001</span></div></div></td>
+                <td><span class="badge badge-gray">Footwear</span></td>
+                <td class="num mono-num">24</td>
+                <td class="num mono-num">$850.00</td>
+                <td><span class="badge badge-success"><span class="dot"></span>In stock</span></td>
+              </tr>
+              <tr>
+                <td><div class="row gap3"><span class="thumb thumb-sm"></span><div class="stack"><span class="fw6 text-sm">Edward Green Chelsea</span><span class="text-xs t-2">LL-2024-FT-009</span></div></div></td>
+                <td><span class="badge badge-gray">Footwear</span></td>
+                <td class="num mono-num t-red">03</td>
+                <td class="num mono-num">$1,420.00</td>
+                <td><span class="badge badge-error"><span class="dot"></span>Low stock</span></td>
+              </tr>
+              <tr>
+                <td><div class="row gap3"><span class="thumb thumb-sm"></span><div class="stack"><span class="fw6 text-sm">Common Projects Achilles</span><span class="text-xs t-2">LL-2024-FT-001 · 41</span></div></div></td>
+                <td><span class="badge badge-gray">Footwear</span></td>
+                <td class="num mono-num t-red">00</td>
+                <td class="num mono-num">$425.00</td>
+                <td><span class="badge badge-error"><span class="dot"></span>Stocked out</span></td>
+              </tr>
+              <tr>
+                <td><div class="row gap3"><span class="thumb thumb-sm"></span><div class="stack"><span class="fw6 text-sm">Crockett &amp; Jones Audley</span><span class="text-xs t-2">LL-2024-FT-017</span></div></div></td>
+                <td><span class="badge badge-gray">Footwear</span></td>
+                <td class="num mono-num">14</td>
+                <td class="num mono-num">$690.00</td>
+                <td><span class="badge badge-amber"><span class="dot"></span>Stale · 90d</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        </div><!-- /panel: archive -->
+
+      </div>
+    </div>
+  </main>
+
+  <!-- LACEY -->
+  <aside class="lacey">
+    <div class="lc-head">
+      <div class="lc-avatar">L</div>
+      <span class="lc-name">Lacey AI</span>
+    </div>
+    <div class="lacey-scroll">
+      <div class="lc-istate on" data-istate="default">
+        <div class="inv-lbubble">"I ran overnight rebalancing across all 3 locations — <strong>3 transfers completed</strong>, <strong>1 reorder placed</strong>. Two things still need you: the <strong>Margiela reorder</strong> ($2,240, over your limit) and the <strong>Edward Green emergency transfer</strong>. Want me to walk you through both?"</div>
+        <div class="chips-label-x">Explore with Lacey</div>
+        <div class="inv-lchips">
+          <button class="inv-lchip" onclick="invToast('Walking you through both — Margiela first.')"><span>Walk me through both</span><span class="ar">→</span></button>
+          <button class="inv-lchip" onclick="invToast('Margiela reorder: 4 units · $2,240 · over your $2K limit.')"><span>Tell me about the Margiela reorder</span><span class="ar">→</span></button>
+          <button class="inv-lchip" onclick="invToast('Edward Green FW26 is 14 days late — HP transfer recommended.')"><span>What’s the Edward Green situation?</span><span class="ar">→</span></button>
+          <button class="inv-lchip" onclick="invToast('Pulling Riverside’s 14 stale SKUs…')"><span>Show me Riverside’s stale inventory</span><span class="ar">→</span></button>
+        </div>
+        <div class="inv-ldivider"></div>
+        <div class="inv-lgold">"Riverside has <strong>14 stale SKUs</strong> — Crockett &amp; Jones and Common Projects sitting over 120 days. Your rule says markdown at 120 days. Want me to apply it?"</div>
+        <div class="inv-lchips" style="margin-top:10px">
+          <button class="inv-lchip" onclick="invToast('Applied the 120-day markdown rule to 14 SKUs.')"><span>Apply the markdown rule</span><span class="ar">→</span></button>
+          <button class="inv-lchip" onclick="invToast('Listing the stale SKUs by age…')"><span>Show me which SKUs first</span><span class="ar">→</span></button>
+        </div>
+      </div><!-- /lc-istate default -->
+
+      <div class="lc-istate" data-istate="stock">
+        <div class="inv-lbubble">"You have <strong>5 SKUs</strong> at low or stocked-out status across your locations. <strong>Common Projects</strong> and <strong>Edward Green</strong> are the most urgent — both have active stockouts at Flagship. Want me to pull transfer options or flag reorders?"</div>
+        <div class="chips-label-x">Explore with Lacey</div>
+        <div class="inv-lchips">
+          <button class="inv-lchip" onclick="invTab('rebalancer'); invToast('Here are the open transfer options.')"><span>Show transfer options</span><span class="ar">→</span></button>
+          <button class="inv-lchip" onclick="invToast('Flagged the low + stocked-out SKUs for reorder.')"><span>Flag reorders for these SKUs</span><span class="ar">→</span></button>
+          <button class="inv-lchip" onclick="invStatus('out'); invToast('Showing stocked-out SKUs only.')"><span>Filter by stocked out only</span><span class="ar">→</span></button>
+          <button class="inv-lchip" onclick="invStatus('healthy'); invToast('Showing healthy + overstocked SKUs.')"><span>What’s healthy and overstocked?</span><span class="ar">→</span></button>
+        </div>
+      </div>
+
+    </div>
+    <div class="lc-foot">
+      <div class="lc-search">
+        <input type="text" class="lc-input" placeholder="Ask Lacey…"/>
+        <button class="lc-send">→</button>
+      </div>
+      <p class="lc-rules"><em>Working from 8 rules you’ve set · <a href="#">Review →</a></em></p>
+    </div>
+  </aside>
+</div>
+
+<style>
+  .thumb{ width:46px; height:46px; border-radius:var(--r-md); flex-shrink:0;
+    background:repeating-linear-gradient(135deg,var(--well) 0 6px,var(--well-2) 6px 12px); border:1px solid var(--line); }
+  .thumb-sm{ width:36px; height:36px; }
+  .transfer{ display:flex; align-items:center; gap:24px; padding:18px 24px; border-bottom:1px solid var(--line-3); }
+  .transfer:hover{ background:var(--card-2); }
+  .flow{ display:flex; align-items:center; gap:14px; flex-shrink:0; }
+  .flow-node{ display:flex; flex-direction:column; gap:3px; min-width:108px; }
+  .flow-node .label-sm{ white-space:nowrap; }
+  .flow .ic svg{ width:18px; height:18px; }
+  .display-xs{ white-space:nowrap; }
+
+  /* ---- Tab nav ---- */
+  .inv-tabs{ display:inline-flex; gap:3px; background:var(--well); border-radius:var(--r-full); padding:3px; }
+  .inv-tab{ font-family:var(--sans); font-size:12px; font-weight:600; letter-spacing:.02em; color:var(--ink-2); background:transparent; border:none; padding:8px 18px; border-radius:var(--r-full); cursor:pointer; white-space:nowrap; transition:background .14s, color .14s; }
+  .inv-tab:hover{ color:var(--ink); }
+  .inv-tab.active{ background:var(--charcoal); color:var(--on-charcoal); }
+  .inv-panel{ display:none; }
+  .inv-panel.on{ display:block; }
+  @media (prefers-reduced-motion:no-preference){ .inv-panel.on{ animation:invfade .3s ease; } @keyframes invfade{ from{ opacity:0; transform:translateY(6px); } to{ opacity:1; transform:none; } } }
+
+  /* ---- Current Stock tab ---- */
+  .stock-toolbar{ display:flex; align-items:center; gap:14px; }
+  .stock-search{ flex:1; display:flex; align-items:center; gap:10px; background:var(--card); border:1px solid var(--line-2); border-radius:var(--r-md); padding:11px 14px; }
+  .stock-search input{ flex:1; border:none; background:transparent; font-family:var(--sans); font-size:13.5px; color:var(--ink); outline:none; }
+  .stock-search input::placeholder{ color:var(--ink-3); }
+  .stock-search .ic svg{ width:17px; height:17px; }
+  .stock-search .ic{ color:var(--ink-3); }
+  .stock-sort{ font-size:12.5px; color:var(--ink-2); font-weight:500; white-space:nowrap; cursor:pointer; display:inline-flex; align-items:center; gap:5px; }
+  .stock-sort .ic svg{ width:14px; height:14px; }
+  .loc-pills{ display:flex; gap:8px; flex-wrap:wrap; }
+  .loc-pill{ font-family:var(--sans); font-size:11.5px; font-weight:500; color:var(--ink-2); background:transparent; border:0.5px solid var(--line-2); border-radius:var(--r-full); padding:7px 15px; cursor:pointer; transition:background .14s, color .14s, border-color .14s; }
+  .loc-pill:hover{ border-color:var(--gold); color:var(--ink); }
+  .loc-pill.active{ background:var(--charcoal); color:var(--on-charcoal); border-color:var(--charcoal); }
+  .stock-row{ display:flex; align-items:center; gap:18px; padding:13px 16px; background:var(--card); border:1px solid var(--line); border-radius:var(--r-md); margin-bottom:8px; transition:border-color .14s, box-shadow .18s; }
+  .stock-row:last-child{ margin-bottom:0; }
+  .stock-row:hover{ border-color:var(--line-2); box-shadow:var(--sh-xs); }
+  .stock-row.hide{ display:none; }
+  .st-thumb{ width:40px; height:40px; border-radius:var(--r-sm); background:repeating-linear-gradient(135deg,var(--well) 0 6px,var(--well-2) 6px 12px); border:1px solid var(--line); flex-shrink:0; display:flex; align-items:center; justify-content:center; font-size:11px; font-weight:700; color:var(--ink-2); letter-spacing:.04em; }
+  .st-info{ flex:1; min-width:0; }
+  .st-name{ font-size:13.5px; font-weight:600; color:var(--ink); }
+  .st-sku{ font-size:11.5px; color:var(--ink-2); margin-top:1px; }
+  .st-locs{ display:flex; gap:18px; flex-shrink:0; }
+  .st-loc{ text-align:center; min-width:34px; transition:opacity .15s; }
+  .st-loc .ll{ font-size:9px; font-weight:600; text-transform:uppercase; letter-spacing:.07em; color:var(--ink-3); display:block; margin-bottom:1px; }
+  .st-loc .lv{ font-family:var(--serif); font-size:18px; font-weight:500; color:var(--ink); font-variant-numeric:tabular-nums; }
+  .st-loc .lv.zero{ color:var(--red); }
+  .st-loc .lv.low{ color:var(--amber); }
+  .st-loc.dim{ opacity:.28; }
+  .st-status{ flex-shrink:0; font-size:10.5px; font-weight:600; letter-spacing:.03em; padding:5px 12px; border-radius:var(--r-full); white-space:nowrap; min-width:104px; text-align:center; }
+  .st-out{ background:#FAECE7; color:#712B13; }
+  .st-low{ background:#FAEEDA; color:#633806; }
+  .st-healthy{ background:#E1F5EE; color:#085041; }
+
+  /* ---- Lacey stock state ---- */
+  .lc-istate{ display:none; }
+  .lc-istate.on{ display:block; }
+  .inv-lbubble{ background:var(--charcoal); border-radius:3px 12px 12px 12px; padding:13px 15px; font-size:12.5px; color:var(--on-charcoal); line-height:1.6; font-style:italic; margin-bottom:18px; }
+  .inv-lbubble strong{ font-style:normal; color:var(--gold); font-weight:500; }
+  .chips-label-x{ font-size:10px; font-weight:600; text-transform:uppercase; letter-spacing:.1em; color:var(--ink-3); margin-bottom:10px; }
+  .inv-lchips{ display:flex; flex-direction:column; gap:8px; }
+  .inv-lchip{ background:var(--card); border:0.5px solid var(--line-2); border-radius:20px; padding:10px 14px; font-family:var(--sans); font-size:12px; font-style:italic; color:var(--ink); cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:10px; text-align:left; transition:background .14s, border-color .14s; }
+  .inv-lchip:hover{ background:var(--well); border-color:var(--gold); }
+  .inv-lchip .ar{ font-style:normal; color:var(--gold-ink); font-weight:600; }
+
+  /* ---- Toast ---- */
+  .inv-toast{ position:fixed; left:50%; bottom:28px; transform:translate(-50%,12px); background:var(--charcoal); color:var(--on-charcoal); font-size:12px; font-style:italic; padding:11px 16px; border-radius:10px; opacity:0; pointer-events:none; transition:opacity .25s, transform .25s; z-index:300; box-shadow:var(--sh-lg); }
+  .inv-toast.show{ opacity:1; transform:translate(-50%,0); }
+
+  /* ---- Agentic rebalancer ---- */
+  .inv-strip{ background:var(--charcoal); border-radius:var(--r-card); padding:16px 20px; }
+  .inv-strip-head{ display:flex; align-items:center; justify-content:space-between; margin-bottom:12px; }
+  .inv-strip-label{ font-size:10px; font-weight:600; text-transform:uppercase; letter-spacing:.1em; color:var(--on-charcoal-2); }
+  .inv-strip-link{ font-size:11px; font-weight:600; color:var(--gold); cursor:pointer; }
+  .inv-srow{ display:flex; gap:10px; align-items:baseline; margin-bottom:8px; font-size:13px; line-height:1.5; }
+  .inv-srow:last-child{ margin-bottom:0; }
+  .inv-smark{ flex-shrink:0; width:14px; font-weight:700; text-align:center; }
+  .inv-smark.ok{ color:var(--gold); }
+  .inv-smark.warn{ color:var(--on-charcoal); }
+  .inv-stext{ color:var(--on-charcoal); font-style:italic; }
+  .inv-stext strong{ font-style:normal; color:var(--gold); font-weight:500; }
+  .inv-slink{ color:var(--gold); font-style:normal; font-weight:600; cursor:pointer; }
+
+  .inv-sec-head{ display:flex; align-items:center; justify-content:space-between; margin-bottom:12px; gap:12px; flex-wrap:wrap; }
+  .inv-sec-title{ display:flex; align-items:center; gap:8px; }
+  .sbadge{ font-size:10px; font-weight:600; letter-spacing:.03em; padding:3px 9px; border-radius:var(--r-full); white-space:nowrap; }
+  .sbadge.done{ background:#E1F5EE; color:#085041; }
+  .sbadge.pending{ background:#FAEEDA; color:#633806; }
+  .sbadge.warn{ background:#FAECE7; color:#712B13; }
+  .inv-cta{ font-size:11.5px; color:var(--ink-2); font-style:italic; }
+  .inv-cta.gold{ color:var(--gold-ink); font-weight:600; font-style:normal; cursor:pointer; }
+
+  .trow{ display:flex; align-items:center; gap:16px; padding:13px 16px; background:var(--card); border:1px solid var(--line); border-radius:var(--r-md); margin-bottom:8px; transition:border-color .14s; }
+  .trow:last-child{ margin-bottom:0; }
+  .trow.done{ opacity:.62; }
+  .trow:not(.done):hover{ border-color:var(--line-2); }
+  .tthumb{ width:36px; height:36px; border-radius:var(--r-sm); background:repeating-linear-gradient(135deg,var(--well) 0 6px,var(--well-2) 6px 12px); border:1px solid var(--line); flex-shrink:0; display:flex; align-items:center; justify-content:center; font-size:10px; font-weight:700; color:var(--ink-2); letter-spacing:.03em; }
+  .tinfo{ flex:1; min-width:0; }
+  .tname{ font-size:13px; font-weight:600; color:var(--ink); }
+  .tsku{ font-size:11.5px; color:var(--ink-2); margin-top:1px; }
+  .tflow{ display:flex; align-items:center; gap:8px; font-size:12px; flex-shrink:0; }
+  .tflow .from{ color:var(--ink-2); }
+  .tflow .arr{ color:var(--line-2); }
+  .tflow .to{ font-weight:600; color:var(--red); }
+  .tflow .to.ok{ color:var(--green); }
+  .tunits{ font-size:13px; font-weight:600; color:var(--ink); white-space:nowrap; flex-shrink:0; min-width:52px; text-align:right; font-variant-numeric:tabular-nums; }
+  .tstatus{ font-size:10.5px; font-weight:600; padding:5px 11px; border-radius:var(--r-full); white-space:nowrap; flex-shrink:0; }
+  .tstatus.done{ background:#E1F5EE; color:#085041; }
+
+  .rgrid{ display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  .rcard{ background:var(--card); border:1px solid var(--line); border-radius:var(--r-md); padding:14px 16px; }
+  .rcard.held{ border-color:var(--gold); }
+  .rtag{ display:inline-flex; align-items:center; gap:5px; font-size:10px; font-weight:600; padding:3px 9px; border-radius:var(--r-full); margin-bottom:8px; }
+  .rtag.placed{ background:#E1F5EE; color:#085041; }
+  .rtag.held{ background:#FAEEDA; color:#633806; }
+  .rtag .d{ width:5px; height:5px; border-radius:50%; }
+  .rname{ font-size:13.5px; font-weight:600; color:var(--ink); margin-bottom:2px; }
+  .rdetail{ font-size:11.5px; color:var(--ink-2); font-style:italic; margin-bottom:10px; }
+  .rmeta{ background:var(--well); border-radius:var(--r-sm); padding:10px 12px; margin-bottom:10px; display:grid; grid-template-columns:1fr 1fr 1.1fr; gap:6px; }
+  .rmeta .ml{ font-size:9px; color:var(--ink-2); text-transform:uppercase; letter-spacing:.05em; }
+  .rmeta .mv{ font-family:var(--serif); font-size:16px; font-weight:500; color:var(--ink); margin-top:2px; font-variant-numeric:tabular-nums; }
+  .rmeta .mv.sm{ font-family:var(--sans); font-size:11px; font-weight:600; }
+  .rmeta .mv.warn{ color:var(--red); }
+  .placed-confirm{ display:flex; align-items:center; gap:6px; font-size:12px; color:var(--green); font-style:italic; }
+
+  /* ---- Agentic Lacey body ---- */
+  .inv-ldivider{ height:0.5px; background:var(--line-2); margin:16px 0; }
+  .inv-lgold{ background:var(--card); border:0.5px solid var(--line-2); border-left:2.5px solid var(--gold); border-radius:0 8px 8px 0; padding:11px 13px; font-size:12px; color:var(--ink); line-height:1.55; font-style:italic; }
+  .inv-lgold strong{ font-style:normal; font-weight:600; }
+
+  /* ---- Lacey footer (Hub-style) ---- */
+  .lc-foot{ padding:14px 18px 18px; border-top:1px solid var(--line); background:var(--card-2); flex-shrink:0; }
+  .lc-search{ display:flex; align-items:center; gap:8px; background:var(--card); border:1px solid var(--line-2); border-radius:8px; padding:8px 8px 8px 14px; margin-bottom:10px; }
+  .lc-input{ flex:1; border:none; background:transparent; font-family:var(--sans); font-size:12.5px; color:var(--ink); outline:none; }
+  .lc-input::placeholder{ color:var(--ink-3); }
+  .lc-send{ width:28px; height:28px; border-radius:6px; background:var(--gold); color:var(--ink); border:none; font-size:14px; font-weight:700; display:flex; align-items:center; justify-content:center; cursor:pointer; flex-shrink:0; transition:filter .12s; }
+  .lc-send:hover{ filter:brightness(.92); }
+  .lc-rules{ font-size:10.5px; color:var(--ink-2); line-height:1.5; margin:0; font-style:italic; }
+  .lc-rules a{ color:var(--gold-ink); font-style:normal; cursor:pointer; }
+
+  /* ---- Lacey header (Hub-style) ---- */
+  .lc-head{ display:flex; align-items:center; gap:10px; padding:18px 20px; border-bottom:0.5px solid var(--line-2); flex-shrink:0; background:var(--card-2); }
+  .lc-avatar{ width:30px; height:30px; border-radius:50%; background:var(--gold); color:var(--ink); font-size:11px; font-weight:700; display:flex; align-items:center; justify-content:center; flex-shrink:0; letter-spacing:.02em; font-family:var(--sans); }
+  .lc-name{ font-size:11px; font-weight:600; letter-spacing:.1em; text-transform:uppercase; color:var(--ink); }
+</style>
+
+<script src="shell.js"></script>
+<script>
+  LL.init({
+    active: 'inventory',
+    title: 'Inventory',
+    brand: { mark: 'LAST + LACE', sub: 'Boutique Operations' },
+    badges: { hub: { value: 3, alert: true }, inventory: 12, vip: 5, staff: 2 },
+    lacey: { placeholder: 'Ask Lacey about stock…' }
+  });
+</script>
+<div class="inv-toast" id="invToast"></div>
+<script>
+  (function(){
+    var statusFilter = 'all';
+    function rows(){ return document.querySelectorAll('#stockList .stock-row'); }
+    function applyFilter(){
+      var sb = document.getElementById('stockSearch');
+      var q = (sb && sb.value ? sb.value : '').toLowerCase().trim();
+      rows().forEach(function(r){
+        var okText = !q || r.getAttribute('data-text').indexOf(q) > -1;
+        var okStatus = statusFilter === 'all' || r.getAttribute('data-status') === statusFilter;
+        r.classList.toggle('hide', !(okText && okStatus));
+      });
+    }
+    window.invFilter = applyFilter;
+    window.invStatus = function(s){ statusFilter = s; applyFilter(); };
+    window.invLoc = function(loc){
+      document.querySelectorAll('.loc-pill').forEach(function(p){ p.classList.toggle('active', p.getAttribute('data-loc') === loc); });
+      document.querySelectorAll('#stockList .st-loc').forEach(function(c){ c.classList.toggle('dim', loc !== 'all' && c.getAttribute('data-loc') !== loc); });
+    };
+    window.invTab = function(name){
+      document.querySelectorAll('.inv-tab').forEach(function(t){ t.classList.toggle('active', t.getAttribute('data-tab') === name); });
+      document.querySelectorAll('.inv-panel').forEach(function(p){ p.classList.toggle('on', p.getAttribute('data-panel') === name); });
+      var stock = (name === 'stock');
+      document.querySelectorAll('.lc-istate').forEach(function(s){ s.classList.toggle('on', stock ? (s.getAttribute('data-istate') === 'stock') : (s.getAttribute('data-istate') === 'default')); });
+      if (stock) { statusFilter = 'all'; var sb = document.getElementById('stockSearch'); if (sb) sb.value = ''; window.invLoc('all'); applyFilter(); }
+      var c = document.querySelector('.canvas'); if (c) c.scrollTop = 0;
+    };
+    var tEl, tT;
+    window.invToast = function(msg){
+      tEl = tEl || document.getElementById('invToast');
+      if (!tEl) return;
+      tEl.textContent = msg; tEl.classList.add('show');
+      clearTimeout(tT); tT = setTimeout(function(){ tEl.classList.remove('show'); }, 2400);
+    };
+  })();
+</script>
+</body>
+</html>

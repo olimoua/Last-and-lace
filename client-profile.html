@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Client Profile · Last + Lace</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="app.css"/>
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar" data-ll-nav></aside>
+
+  <main class="main" data-screen-label="Client Profile">
+    <header class="topbar">
+      <div class="breadcrumb">
+        <a class="crumb" href="vip-health.html">VIP Clients</a>
+        <span class="sep">/</span>
+        <span class="crumb current">Dashiell Sato</span>
+      </div>
+      <div class="row gap2">
+        <button class="btn btn-secondary btn-sm"><span class="ic ic-sm" data-ic="mail"></span>Draft Outreach</button>
+        <button class="iconbtn"><span class="ic" data-ic="more"></span></button>
+      </div>
+    </header>
+
+    <div class="canvas">
+      <div class="canvas-inner stack" style="gap:32px">
+
+        <a class="btn btn-tertiary btn-sm rise" href="vip-health.html" style="align-self:flex-start; margin-left:-8px"><span class="ic ic-sm" data-ic="back"></span>All clients</a>
+
+        <!-- PROFILE HEADER -->
+        <section class="card rise" style="overflow:hidden">
+          <div class="card-charcoal" style="border-radius:0; border:none; padding:30px 32px">
+            <div class="row gap5" style="align-items:flex-start">
+              <span class="avatar avatar-lg" style="width:72px; height:72px; font-size:24px; background:var(--red-soft); color:var(--red); border:none">DS</span>
+              <div class="stack gap2" style="flex:1">
+                <div class="prof-id">
+                  <span class="display-md" style="color:var(--on-charcoal)">Dashiell Sato</span>
+                  <span class="badge badge-error prof-tag"><span class="dot"></span>Lapsed</span>
+                  <span class="badge badge-gold prof-tag" style="margin-left:6px"><span class="dot"></span>Platinum</span>
+                </div>
+                <span class="text-md" style="color:var(--on-charcoal-2)">Flagship (Downtown) &middot; Women &middot; EU 37 &middot; C1011</span>
+                <div class="row gap4" style="margin-top:6px; flex-wrap:wrap">
+                  <span class="label-sm" style="color:var(--on-charcoal-2)">Joined Jan 19, 2024</span>
+                  <span class="label-sm" style="color:var(--on-charcoal-2)">&middot;</span>
+                  <span class="label-sm" style="color:var(--on-charcoal-2)">Email: dashiell.sato@email.com</span>
+                  <span class="label-sm" style="color:var(--on-charcoal-2)">&middot;</span>
+                  <span class="label-sm" style="color:var(--on-charcoal-2)">(314) 929-9209</span>
+                </div>
+              </div>
+              <div class="row gap2" style="align-self:flex-start">
+                <span class="badge" style="background:rgba(255,255,255,.08); color:var(--on-charcoal-2)">Email opt-in</span>
+                <span class="badge" style="background:rgba(255,255,255,.06); color:rgba(255,255,255,.3)">No SMS</span>
+              </div>
+            </div>
+          </div>
+          <!-- STATS ROW -->
+          <div class="grid" style="grid-template-columns:repeat(4,1fr)">
+            <div class="pstat"><span class="label-sm t-2">Lifetime Spend</span><span class="stat" style="font-size:30px">$8,520</span><span class="text-xs t-2">2 visits total</span></div>
+            <div class="pstat"><span class="label-sm t-2">Days Lapsed</span><span class="stat t-red" style="font-size:30px">220 days</span><span class="text-xs t-2">Last visit Oct 26, 2025</span></div>
+            <div class="pstat"><span class="label-sm t-2">Loyalty Points</span><span class="stat" style="font-size:30px">2,854</span><span class="text-xs t-2">5,112 earned YTD</span></div>
+            <div class="pstat" style="border-right:none"><span class="label-sm t-2">NPS Score</span><span class="stat t-amber" style="font-size:30px">5 / 10</span><span class="text-xs t-2">Surveyed Oct 21, 2025</span></div>
+          </div>
+        </section>
+
+        <!-- MAIN CONTENT: two columns -->
+        <div class="rise grid" style="grid-template-columns:1fr 1fr; gap:20px; align-items:start">
+
+          <!-- LEFT: Clienteling notes + contact prefs -->
+          <div class="stack gap4">
+
+            <!-- Clienteling note -->
+            <div class="card card-pad stack" style="gap:16px; padding:24px">
+              <div class="spread"><span class="label-sm t-2">Clienteling Notes</span><button class="btn btn-tertiary btn-sm"><span class="ic ic-sm" data-ic="add"></span>Add note</button></div>
+              <div class="note-entry">
+                <div class="spread" style="margin-bottom:8px">
+                  <span class="badge badge-error"><span class="dot"></span>Active · Bridal</span>
+                  <span class="text-xs t-3">Oct 26, 2025</span>
+                </div>
+                <p class="text-md" style="font-style:italic; line-height:1.65; color:var(--ink-2)">&ldquo;Bridal styling &mdash; wedding in September 2026. Wants something timeless but not boring. Has been looking at Edward Green&rsquo;s closed-toe court styles. Size 37, slightly narrow.&rdquo;</p>
+                <span class="note-attr" style="margin-top:10px; display:inline-flex; align-items:center; gap:5px; font-size:11px; color:var(--ink-3); font-weight:500"><span class="ic ic-sm" data-ic="person"></span>Theo Park &middot; Flagship &nbsp;&middot;&nbsp; Oct 26, 2025</span>
+              </div>
+              <div class="reco">
+                <span class="label-sm">Lacey &middot; Context</span>
+                <p class="text-sm" style="margin-top:6px">&ldquo;Wedding is in approximately 90 days. The Edward Green bespoke bridal programme has an 8-week lead time &mdash; this is the critical outreach window.&rdquo;</p>
+                <span class="note-attr" style="margin-top:8px; display:inline-flex; align-items:center; gap:5px; font-size:11px; color:var(--ink-3); font-weight:500"><span class="ic ic-sm" data-ic="sparkle"></span>Lacey AI &nbsp;&middot;&nbsp; Jun 3, 2026</span>
+              </div>
+            </div>
+
+            <!-- Preferred brands + associate -->
+            <div class="card card-pad stack" style="gap:16px; padding:24px">
+              <span class="label-sm t-2">Profile Details</span>
+              <div class="grid" style="grid-template-columns:1fr 1fr; gap:12px">
+                <div class="detail-cell"><span class="label-sm t-2">Favourite brands</span><span class="text-sm fw6" style="margin-top:4px; display:block">Edward Green</span></div>
+                <div class="detail-cell"><span class="label-sm t-2">Size</span><span class="text-sm fw6" style="margin-top:4px; display:block">EU 37 &middot; Women</span></div>
+                <div class="detail-cell"><span class="label-sm t-2">Home location</span><span class="text-sm fw6" style="margin-top:4px; display:block">Flagship</span></div>
+                <div class="detail-cell"><span class="label-sm t-2">Preferred contact</span><span class="text-sm fw6" style="margin-top:4px; display:block">Email only</span></div>
+                <div class="detail-cell"><span class="label-sm t-2">Segment</span><span class="badge badge-error" style="margin-top:4px">Lapsed</span></div>
+                <div class="detail-cell"><span class="label-sm t-2">Preferred associate</span><span class="text-sm fw6" style="margin-top:4px; display:block">Unassigned</span></div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- RIGHT: Loyalty card -->
+          <div class="card stack" style="overflow:hidden">
+            <div class="card-charcoal" style="border-radius:0; border:none; padding:22px 24px 20px">
+              <div class="spread" style="margin-bottom:16px">
+                <div class="row gap3">
+                  <span class="ic t-gold" data-ic="diamond"></span>
+                  <span class="label-sm" style="color:var(--on-charcoal-2)">Loyalty Programme</span>
+                </div>
+                <span class="badge" style="background:rgba(196,168,130,.2); color:var(--gold)">Platinum</span>
+              </div>
+              <!-- Points ring visual -->
+              <div class="row gap5" style="align-items:center">
+                <div class="points-ring">
+                  <svg viewBox="0 0 80 80" width="80" height="80">
+                    <circle cx="40" cy="40" r="32" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="7"/>
+                    <circle cx="40" cy="40" r="32" fill="none" stroke="var(--gold)" stroke-width="7" stroke-dasharray="201" stroke-dashoffset="0" stroke-linecap="round" transform="rotate(-90 40 40)"/>
+                    <text x="40" y="36" text-anchor="middle" fill="var(--on-charcoal)" font-family="EB Garamond, serif" font-size="14" font-weight="600">100%</text>
+                    <text x="40" y="50" text-anchor="middle" fill="var(--on-charcoal-2)" font-family="Inter, sans-serif" font-size="9">at max</text>
+                  </svg>
+                </div>
+                <div class="stack gap3">
+                  <div class="stack gap1"><span class="label-sm" style="color:var(--on-charcoal-2)">Points balance</span><span class="stat" style="font-size:28px; color:var(--on-charcoal)">2,854</span></div>
+                  <div class="row gap4">
+                    <div class="stack gap1"><span class="label-sm" style="color:var(--on-charcoal-2)">Earned YTD</span><span class="text-sm fw6" style="color:var(--on-charcoal)">5,112 pts</span></div>
+                    <div class="stack gap1"><span class="label-sm" style="color:var(--on-charcoal-2)">Redeemed</span><span class="text-sm fw6" style="color:var(--on-charcoal)">2,300 pts</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Loyalty details -->
+            <div class="stack" style="padding:20px 24px; gap:16px">
+              <div class="grid" style="grid-template-columns:1fr 1fr; gap:12px">
+                <div class="loyalty-cell">
+                  <span class="label-sm t-2">Enrolled</span>
+                  <span class="text-sm fw6">Jan 19, 2024</span>
+                </div>
+                <div class="loyalty-cell">
+                  <span class="label-sm t-2">Tier anniversary</span>
+                  <span class="text-sm fw6">Jan 19, 2027</span>
+                </div>
+                <div class="loyalty-cell">
+                  <span class="label-sm t-2">Last reward redeemed</span>
+                  <span class="text-sm fw6">$100 store credit</span>
+                </div>
+                <div class="loyalty-cell">
+                  <span class="label-sm t-2">Birthday month</span>
+                  <div class="row gap2" style="margin-top:3px"><span class="badge badge-gold"><span class="dot"></span>August</span><span class="text-xs t-2">~2 months</span></div>
+                </div>
+                <div class="loyalty-cell">
+                  <span class="label-sm t-2">Referrals</span>
+                  <span class="text-sm fw6">0</span>
+                </div>
+                <div class="loyalty-cell">
+                  <span class="label-sm t-2">Loyalty status</span>
+                  <span class="badge badge-error"><span class="dot"></span>At risk</span>
+                </div>
+              </div>
+
+              <div class="divider"></div>
+
+              <!-- Upcoming opportunity -->
+              <div class="well" style="background:var(--gold-soft); border:1px solid var(--line); border-radius:var(--r-md); padding:14px 16px">
+                <span class="label-sm t-gold" style="display:block; margin-bottom:6px">Birthday Opportunity &middot; August</span>
+                <p class="text-sm">Dashiell&rsquo;s birthday is in August. A personalised Edward Green shoe care gift (&lt;$120) could re-engage her before the wedding.</p>
+              </div>
+
+              <div class="stack gap2">
+                <button class="btn btn-primary btn-block btn-sm">Draft Birthday Outreach</button>
+                <button class="btn btn-secondary btn-block btn-sm">Add to Gift Campaign</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- LACEY -->
+  <aside class="lacey">
+    <div class="lacey-head" data-ll-lacey-head></div>
+    <div class="lacey-scroll">
+
+      <section class="lacey-section">
+        <div class="card-charcoal card-pad" style="padding:20px">
+          <span class="label-sm" style="color:var(--on-charcoal-2); display:block; margin-bottom:12px">Outreach Strategy</span>
+          <div class="reco reco-ink" style="margin-bottom:16px">
+            <p class="text-sm">&ldquo;Lead with the bridal narrative &mdash; not a sales pitch. Reference the September timeline and offer a private Edward Green bridal preview. Frame the bespoke programme as a wedding gift she gives herself.&rdquo;</p>
+          </div>
+          <div class="lacey-actions" style="display:flex; gap:8px; flex-direction:column">
+            <button class="btn btn-gold btn-block btn-sm">Generate Email Draft</button>
+            <button class="btn btn-secondary btn-sm btn-block" style="background:rgba(255,255,255,.08); color:var(--on-charcoal); border-color:rgba(255,255,255,.16)">Schedule Follow-up</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="lacey-section">
+        <span class="label-sm">Inventory Match</span>
+        <div class="card card-pad" style="padding:18px">
+          <p class="text-sm" style="margin-bottom:14px">Edward Green &middot; Size 37 &middot; Women &mdash; checking current stock across all locations.</p>
+          <div class="stack gap2">
+            <div class="well" style="border:none; background:var(--green-soft); border-radius:var(--r-md); padding:10px 12px">
+              <div class="spread"><span class="text-sm fw6">EG Audrey Court</span><span class="badge badge-success"><span class="dot"></span>In stock</span></div>
+              <span class="text-xs t-2">Flagship &middot; 1 unit &middot; $1,420</span>
+            </div>
+            <div class="well" style="border:none; background:var(--red-soft); border-radius:var(--r-md); padding:10px 12px">
+              <div class="spread"><span class="text-sm fw6">EG Portman</span><span class="badge badge-error"><span class="dot"></span>Stocked out</span></div>
+              <span class="text-xs t-2">All locations &middot; On order</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="lacey-section">
+        <span class="label-sm">Quick Actions</span>
+        <div class="stack gap2">
+          <button class="btn btn-secondary btn-sm btn-block" style="justify-content:flex-start; text-align:left; font-weight:400; font-size:12px; font-style:italic; color:var(--ink-2)">&ldquo;Assign to Theo Park as preferred stylist&rdquo;</button>
+          <button class="btn btn-secondary btn-sm btn-block" style="justify-content:flex-start; text-align:left; font-weight:400; font-size:12px; font-style:italic; color:var(--ink-2)">&ldquo;Flag for August birthday campaign&rdquo;</button>
+          <button class="btn btn-secondary btn-sm btn-block" style="justify-content:flex-start; text-align:left; font-weight:400; font-size:12px; font-style:italic; color:var(--ink-2)">&ldquo;Log a note from today&rdquo;</button>
+        </div>
+      </section>
+
+    </div>
+    <div class="lacey-foot" data-ll-lacey-foot></div>
+  </aside>
+</div>
+
+<style>
+  .pstat{ display:flex; flex-direction:column; gap:6px; padding:22px 24px; border-right:1px solid var(--line); }
+  .prof-id{ margin-bottom:2px; }
+  .prof-id .display-md{ display:inline; vertical-align:middle; }
+  .prof-tag{ display:inline-flex; vertical-align:middle; margin-left:10px; }
+  .note-entry{ background:var(--well); border-radius:var(--r-md); padding:16px 18px; }
+  .detail-cell{ display:flex; flex-direction:column; padding:10px 12px; background:var(--well); border-radius:var(--r-md); }
+  .loyalty-cell{ display:flex; flex-direction:column; gap:4px; padding:10px 12px; background:var(--well); border-radius:var(--r-md); }
+  .loyalty-cell .label-sm{ white-space:nowrap; }
+  .loyalty-cell .text-sm{ white-space:nowrap; }
+  .points-ring{ flex-shrink:0; }
+  .note-attr .ic svg{ width:12px; height:12px; }
+  .lacey-actions .btn .ic svg{ width:16px; height:16px; }
+</style>
+
+<script src="shell.js"></script>
+<script>
+  LL.init({
+    active: 'vip',
+    title: 'Dashiell Sato',
+    brand: { mark: 'LAST + LACE', sub: 'Boutique Operations' },
+    badges: { hub: { value: 3, alert: true }, inventory: 12, vip: 5, staff: 2 },
+    lacey: { sub: 'Client Intel', placeholder: 'Ask Lacey about Dashiell\u2026' }
+  });
+</script>
+</body>
+</html>
